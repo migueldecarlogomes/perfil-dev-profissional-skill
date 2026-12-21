@@ -33,6 +33,8 @@ gh skill install migueldecarlogomes/perfil-dev-completo-skill perfil-dev-complet
 
 Troque `claude-code` pelo seu agente (`github-copilot`, `cursor`, `codex`...). Sem o `gh`, copie a pasta `skills/perfil-dev-completo` para a pasta de skills do seu agente, por exemplo `~/.claude/skills/`.
 
+**No claude.ai (sem terminal):** baixe o arquivo `perfil-dev-completo.skill` da [última versão](https://github.com/migueldecarlogomes/perfil-dev-completo-skill/releases/latest) e envie na área de Skills das configurações do claude.ai. Ali funcionam o currículo, o LinkedIn (textos para colar), a pesquisa de vagas e o plano de evolução. Portfólio, README do GitHub e contribuições precisam de um agente com terminal, como o Claude Code.
+
 **Requisitos:** git, Node.js 20+ e GitHub CLI (`gh auth login`). Para ler PRs do Azure DevOps, Azure CLI (opcional, só leitura). Para editar o LinkedIn, um agente com acesso ao navegador.
 
 ## Usar
@@ -60,6 +62,10 @@ A skill trabalha em fases: auditoria, entrevista, diagnóstico com pesquisa de v
 - **Empresa só leitura:** repositórios e o Azure DevOps da empresa são só lidos. O que vai para lugar público são contagens, nunca título de PR, mensagem de commit ou código.
 - **Configuração fora do Git:** dados como organização e e-mail ficam em `scripts/config.local.json`, que está no `.gitignore`.
 - **Confirmação antes de publicar:** o agente pede antes de publicar no LinkedIn, fazer push ou mudar a visibilidade de um repositório.
+
+## Contribuir
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md). Não cole dados da sua empresa em issues.
 
 ## Licença
 
