@@ -1,11 +1,24 @@
-# Checklist de auditoria — Career 360
+# Checklist de auditoria
 
-Use na Fase 1 (leitura) e na Fase 3 (diagnóstico). Para cada item, classifique:
+Use na Fase 1 (leitura) e na Fase 3 (diagnóstico). O alinhamento com as vagas do cargo-alvo fica em `vagas-alvo.md`.
 
-- ✅ **OK** — manter
-- ⚠️ **Fraco** — existe, mas precisa melhorar
-- ❌ **Ausente / errado** — corrigir com prioridade
-- 🕒 **Desatualizado** — era verdade, não é mais (ou não dá para saber)
+## Sumário
+1. Coerência entre pilares
+2. Sinais de desatualização
+3. Currículo
+4. LinkedIn
+5. Portfólio
+6. GitHub
+7. Lacunas profissionais
+
+## Como classificar
+
+Para cada item, classifique:
+
+- **OK:** manter
+- **Fraco:** existe, mas precisa melhorar
+- **Ausente ou errado:** corrigir com prioridade
+- **Desatualizado:** era verdade, não é mais (ou não dá para saber)
 
 Severidade para o plano de ação: **Alta** (bloqueia triagem ou contradiz outro pilar), **Média** (reduz impacto), **Baixa** (polimento).
 
@@ -94,7 +107,7 @@ Severidade para o plano de ação: **Alta** (bloqueia triagem ou contradiz outro
 
 ## 5. Portfólio
 
-**Teste dos 10 segundos** — no topo da página, sem rolar:
+**Teste dos 10 segundos:** no topo da página, sem rolar:
 - [ ] Nome
 - [ ] Cargo/área (ex.: "Desenvolvedor Back-end")
 - [ ] Stack principal
@@ -114,7 +127,7 @@ Severidade para o plano de ação: **Alta** (bloqueia triagem ou contradiz outro
 - [ ] Texto revisado (ortografia, consistência de idioma)
 - [ ] Sem seções vazias ou "em breve"
 
-## 6. GitHub — perfil e repositórios
+## 6. GitHub: perfil e repositórios
 
 **Perfil**
 - [ ] Foto e nome iguais aos do LinkedIn
@@ -131,7 +144,8 @@ Severidade para o plano de ação: **Alta** (bloqueia triagem ou contradiz outro
 - [ ] Visual limpo: poucos badges, sem contador de visitas, troféus, GIFs e widgets em excesso
 - [ ] Sem links quebrados nem estatísticas de linguagem enganosas como destaque principal
 
-**Repositórios em destaque** (Tech Lead)
+**Repositórios em destaque** (olhar de tech lead)
+- [ ] Pelo menos um repositório público na linguagem do cargo-alvo
 - [ ] Descrição curta + topics preenchidos
 - [ ] README com: o que é, problema que resolve, stack, como rodar, prints/GIF, link de deploy
 - [ ] Estrutura de pastas organizada; sem `node_modules`, `.env` ou credenciais commitadas
@@ -146,7 +160,7 @@ Severidade para o plano de ação: **Alta** (bloqueia triagem ou contradiz outro
 
 ## 7. Lacunas profissionais (para "O que melhorar como profissional")
 
-Compare com o nível desejado:
+Compare com o nível desejado. A tabela é só uma régua geral: o que vale para o cargo do usuário sai da pesquisa de `vagas-alvo.md`.
 
 | Nível | Expectativa mínima comum |
 |---|---|
@@ -156,4 +170,4 @@ Compare com o nível desejado:
 
 Categorias para apontar lacunas: fundamentos técnicos · testes · deploy/cloud · banco de dados · Git/colaboração · documentação · comunicação técnica (escrever README, explicar decisões) · inglês.
 
-Cada lacuna deve vir com **1 ação concreta e verificável** (ex.: "adicionar testes de integração na API X com Jest e rodar no GitHub Actions"), não com conselho genérico.
+Cada lacuna vai para o plano de `evolucao.md` com **1 ação concreta e verificável** (ex.: "adicionar testes de integração na API X com Jest e rodar no GitHub Actions"), não com conselho genérico.

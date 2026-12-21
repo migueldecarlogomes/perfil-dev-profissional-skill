@@ -1,19 +1,21 @@
 # perfil-dev-completo
 
-Skill para agentes de IA (Claude Code, GitHub Copilot, Cursor, Codex e outros) que monta, do zero ou atualizando o que já existe, a presença profissional inteira de um dev. Tudo fica ligado entre si:
+Skill para agentes de IA (Claude Code, GitHub Copilot, Cursor, Codex e outros) que monta, do zero ou atualizando o que já existe, a presença profissional inteira de quem trabalha com tecnologia, para **qualquer cargo e nível**. Tudo fica ligado entre si:
 
 - **Portfólio** em Next.js com tema próprio, seletor **PT / EN** (incluindo troca automática do PDF do currículo), uma página por projeto e por tecnologia, publicado no GitHub Pages.
 - **README de perfil do GitHub** com tipografia em SVG, botões e ícones de stack. Toda imagem leva ao portfólio.
 - **Calendário de contribuições que se atualiza sozinho**, no site (ao vivo, pela API pública do GitHub) e no README (gerado de novo todo dia pelo deploy).
 - **Currículo** em PDF de 1 página, compatível com ATS, também em inglês, e **revisão de currículo**.
 - **LinkedIn:** título, Sobre, experiência, projetos com link, competências e Destaque.
+- **Alinhamento com as vagas:** o agente pesquisa de 5 a 10 vagas reais do seu cargo, nível e região, monta uma matriz de palavras-chave e mostra o que o seu perfil já prova e o que falta.
+- **Plano de evolução:** o que construir, estudar ou certificar para chegar na vaga, em ordem de impacto.
 - **Extras:** imagem de compartilhamento do link, sitemap e repositório demonstrativo para projeto privado.
 
 > **English:** an [Agent Skill](https://agentskills.io) that builds a developer's whole professional presence (portfolio site, GitHub profile README, auto-updating contribution graph, ATS-friendly resume and LinkedIn), all linked together. Instructions are in Portuguese.
 
 ## Resultado
 
-O exemplo real, feito com esta skill: [portfólio](https://migueldecarlogomes.github.io) e [perfil do GitHub](https://github.com/migueldecarlogomes).
+O exemplo real, feito com esta skill para uma vaga de back-end .NET: [portfólio](https://migueldecarlogomes.github.io) e [perfil do GitHub](https://github.com/migueldecarlogomes).
 
 | README de perfil | Portfólio |
 |---|---|
@@ -36,16 +38,17 @@ Troque `claude-code` pelo seu agente (`github-copilot`, `cursor`, `codex`...). S
 Peça algo como:
 
 - **"Quero atualizar meu perfil profissional completo"**: auditoria dos 4 pilares, entrevista, diagnóstico e construção.
+- **"Meu perfil está de acordo com o que os recrutadores pedem?"**: pesquisa de vagas, comparação e plano.
 - **"Cria meu portfólio"**, **"refaz meu README do GitHub"**, **"revisa meu currículo"**, **"atualiza meu LinkedIn"**: só o pilar pedido.
 
-A skill trabalha em fases: auditoria, entrevista, diagnóstico, construção e revisão com publicação. No fim, roda um checklist que confere links, números, PDFs, celular e dados sensíveis.
+A skill trabalha em fases: auditoria, entrevista, diagnóstico com pesquisa de vagas, construção, revisão com publicação e plano de evolução. No fim, roda um checklist que confere links, números, PDFs, celular e dados sensíveis.
 
 ## O que tem dentro
 
 | Pasta | Conteúdo |
 |---|---|
 | `SKILL.md` | O fluxo, as regras e as outras skills que ela usa em cada etapa (design, acessibilidade, revisão de código, PDF) |
-| `references/` | Um guia por entrega: portfólio, README, contribuições ao vivo, currículo, LinkedIn, extras, como conferir o código dos projetos e o checklist final |
+| `references/` | Um guia por entrega (portfólio, README, contribuições ao vivo, currículo, LinkedIn, extras), alinhamento com as vagas, plano de evolução, armadilhas conhecidas, como conferir o código dos projetos e o checklist final |
 | `modelos/` | O código real do exemplo: componentes e páginas do portfólio, scripts que geram os SVGs com fontes de verdade, deploy diário, README e currículos |
 | `exemplos/` | Prints do resultado, para o agente comparar |
 

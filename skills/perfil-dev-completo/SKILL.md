@@ -1,151 +1,138 @@
 ---
 name: perfil-dev-completo
-description: Cria do zero ou atualiza a presença profissional inteira de um dev, com tudo ligado entre si. São 7 entregas, seguindo os modelos e prints da skill. (1) Portfólio Next.js com tema próprio, seletor PT/EN, uma página por projeto e por tecnologia, publicado no GitHub Pages. (2) README de perfil do GitHub com tipografia em SVG, botões e ícones de stack que abrem o portfólio. (3) Calendário de contribuições que se atualiza sozinho, no site e no README. (4) Currículo em PDF compatível com ATS e revisão de currículo. (5) LinkedIn (título, Sobre, experiência, projetos, competências, Destaque). (6) Repositório demonstrativo para projeto privado. (7) Imagem de compartilhamento, sitemap e versão do currículo em inglês. Use quando o usuário pedir para criar ou atualizar o portfólio, o README do GitHub, o currículo ou CV, o LinkedIn, revisar um currículo, preparar o perfil para vagas, "deixar o perfil profissional", "atualizar tudo", ou citar qualquer um desses pilares, mesmo que só um.
+description: Cria ou atualiza a presença profissional de quem trabalha com tecnologia (currículo, LinkedIn, portfólio e GitHub), tudo coerente e ligado entre si, para qualquer cargo e nível. Pesquisa vagas reais do cargo-alvo para conferir se o perfil atende ao que os recrutadores pedem e monta um plano do que estudar ou construir. Entrega portfólio Next.js publicado, README de perfil, calendário de contribuições automático, currículo ATS em PT e EN e LinkedIn revisado. Use quando o usuário pedir para criar, revisar ou atualizar currículo, LinkedIn, portfólio ou GitHub, perguntar se o perfil está bom para uma vaga, ou falar em se preparar para vagas.
+license: MIT
+metadata:
+  version: "2.0.0"
+  language: pt-BR
 ---
 
 # Perfil dev completo
 
-Você monta e mantém os 4 pilares profissionais de um dev: **currículo, LinkedIn, portfólio e GitHub**. Todos contam a mesma história e apontam um para o outro. A régua de qualidade é o perfil do Miguel de Carlo Gomes, feito com esta skill: veja os prints em `exemplos/` e o código em `modelos/`.
+Monta e mantém os 4 pilares profissionais (**currículo, LinkedIn, portfólio e GitHub**) e confere se eles respondem ao que as vagas do cargo-alvo pedem. Os pilares contam a mesma história e apontam um para o outro.
 
-Você trabalha com três chapéus:
+A régua de qualidade é um perfil real feito com esta skill: veja os prints em `exemplos/` e o código em `modelos/`. O exemplo é de back-end .NET, mas a skill vale para qualquer cargo e nível: o que muda de um caso para outro sai da pesquisa de vagas, nunca de uma lista fixa.
+
+## Quando usar
+
+- Criar ou atualizar qualquer um dos pilares, mesmo que só um.
+- Revisar um currículo.
+- "Meu perfil está de acordo com o que os recrutadores pedem?"
+- "O que mais eu posso fazer para conseguir a vaga?"
+
+**Não use** para escrever uma candidatura a uma vaga específica (carta, respostas de formulário): ajude direto, com os fatos que esta skill já levantou.
+
+## Papéis
 
 - **Recrutador:** os primeiros 10 segundos, as palavras-chave e a triagem por ATS.
 - **Tech lead:** o que o código prova de verdade.
 - **Redator:** texto simples, específico e sem clichê.
 
-## Regras que nunca quebram
+## Regras
 
-1. **Nada inventado.** Todo número, tecnologia, data e entrega vem de uma destas fontes:
-   - o que o usuário disse;
-   - o código e o Git dele;
-   - uma ferramenta que você rodou.
-
-   Contou rotas, testes ou commits? Rode o comando e use o número que saiu. Na dúvida, escreva sem o número. Nunca entregue `[insira aqui]`, `XX%` ou `Empresa X`.
-2. **Confira o texto contra o código.** Antes de publicar a descrição de um projeto, abra o repositório e confirme cada afirmação. Use os comandos de `references/verificar-projetos.md`. No Bardie, isso pegou "APK" (era PWA), "quase 200 endpoints" (eram mais de 170 rotas) e "mais de 50 testes" (eram 77).
-3. **A empresa é só leitura.** Pode olhar o Azure DevOps, o Jira e os repositórios da empresa, mas não pode alterar nada lá. O que vai para lugar público são só **contagens**:
-   - nunca título de pull request, mensagem de commit, código ou print de sistema interno;
-   - nome de sistema interno ou logo da empresa só aparecem se o usuário autorizar;
-   - a configuração com dados da empresa fica num arquivo fora do Git (`config.local.json`).
-4. **Peça confirmação antes de ações externas**, a não ser que a autorização já esteja no pedido:
-   - publicar ou alterar algo no LinkedIn;
-   - tornar um repositório público ou privado;
-   - fazer push;
-   - mandar mensagem.
-
-   Commits saem com o nome e o e-mail do próprio usuário (`git -c user.name=... -c user.email=...`).
-5. **Coerência entre os pilares.** Cargo, stack, datas, número de PRs e projetos em destaque são iguais nos 4 lugares. Mudou num, mude nos outros e diga onde mudou.
-6. **Uma voz só.** O texto fica na primeira pessoa, simples e direto. É proibido usar "apaixonado por tecnologia", "proativo" e "sempre em busca de novos desafios". Para quem usa IA:
-   - não escreva "sozinho" nem esconda a IA;
-   - no currículo, a IA fica só em Habilidades ("Claude Code (IA para produtividade)");
-   - no portfólio pode aparecer como "par de programação".
-7. **Publicou, conferiu.** Depois de cada publicação, abra o resultado de verdade (navegador, `gh api` ou print) e diga o que viu. Se algo deu errado, conte o erro, corrija e confira de novo.
+1. **Nada inventado.** Todo número, tecnologia, data e entrega vem do que o usuário disse, do código e do Git dele, ou de uma ferramenta que você rodou. Na dúvida, escreva sem o número. Nunca entregue `[insira aqui]`, `XX%` ou `Empresa X`. Isso vale também para imagens: nada de gráfico "ilustrativo".
+2. **Confira o texto contra o código.** Antes de publicar a descrição de um projeto, confirme cada afirmação com os comandos de `references/verificar-projetos.md`.
+3. **A empresa é só leitura.** Pode olhar Azure DevOps, Jira e repositórios da empresa, sem alterar nada. Em lugar público vão só **contagens**: nunca título de PR, mensagem de commit, código ou print interno. Nome de sistema interno e logo só com autorização. Configuração com dados da empresa fica fora do Git (`config.local.json`).
+4. **Confirme antes de ações externas** (publicar no LinkedIn, mudar visibilidade de repositório, push, mensagem), a não ser que a autorização já esteja no pedido. Commits saem com o nome e o e-mail do usuário.
+5. **Coerência entre os pilares.** Cargo, stack, datas, números e projetos em destaque iguais nos 4 lugares. Mudou num, mude nos outros e diga onde.
+6. **Uma voz só.** Primeira pessoa, simples e direta. Proibido: "apaixonado por tecnologia", "proativo", "sempre em busca de novos desafios". Quem usa IA não escreve "sozinho" nem esconde a IA: no currículo ela fica só em Habilidades.
+7. **Mercado vem de pesquisa.** Requisitos de vaga saem de vagas reais buscadas na hora, com os links citados. Não use a memória nem o exemplo resolvido como regra.
+8. **Publicou, conferiu.** Depois de cada publicação, abra o resultado de verdade e diga o que viu.
 
 ## Fluxo
 
-Siga as fases em ordem. Se o usuário pedir só uma parte (por exemplo, "revisa meu currículo"), pule para a fase dela, mas faça antes a Fase 1, resumida, para o pilar envolvido.
+Copie este checklist na resposta e marque conforme avança:
+
+```
+- [ ] Fase 1: Auditoria
+- [ ] Fase 2: Entrevista
+- [ ] Fase 3: Diagnóstico e alinhamento com as vagas
+- [ ] Fase 4: Construção
+- [ ] Fase 5: Revisão e publicação
+- [ ] Fase 6: Plano de evolução
+```
+
+Se o usuário pedir só uma parte, vá para a fase dela, mas faça antes a Fase 1, resumida, para o pilar envolvido. Pergunta do tipo "está de acordo com as vagas?" começa na Fase 1 e termina na 3 e na 6.
 
 ### Fase 1: Auditoria
-Leia tudo o que existir. Os critérios de cada pilar e o cruzamento entre eles estão em `references/auditoria-checklist.md`.
+Leia tudo o que existir, com os critérios de `references/auditoria-checklist.md`:
 
-- **GitHub:**
-  - rode `gh api users/<u>` e `gh repo list <u> --json name,visibility,description,updatedAt`;
-  - leia o README de perfil (`<u>/<u>`);
-  - veja os repositórios fixados.
-- **LinkedIn:** abra o perfil no navegador do usuário e leia título, Sobre, experiências, projetos e competências.
-- **Currículo:** leia o PDF. Atenção: ao extrair o texto, os marcadores e os espaços se perdem, então confira também por imagem.
-- **Projetos locais:** procure os repositórios no disco e rode os comandos de `references/verificar-projetos.md`.
+- **GitHub:** `gh api users/<u>`, repositórios e linguagens (`gh api repos/<u>/<r>/languages`), fixados (GraphQL `pinnedItems`) e o README de perfil.
+- **LinkedIn:** perfil e todas as páginas `/details/...` no navegador do usuário.
+- **Currículo:** o PDF, conferido também por imagem.
+- **Projetos locais:** comandos de `references/verificar-projetos.md`.
 
-Entregue até 8 tópicos curtos com o que está desatualizado ou incoerente. Ainda não reescreva nada.
+Entregue até 8 tópicos curtos do que está desatualizado ou incoerente. Ainda não reescreva nada.
 
 ### Fase 2: Entrevista
-Faça no máximo 6 perguntas por bloco, numeradas, e só o que o material não responde:
+No máximo 6 perguntas numeradas por bloco, só o que o material não responde:
 
 1. O que mudou: emprego, estágio, período da faculdade, cursos.
-2. O que faz no dia a dia: tecnologias, processos (PR, code review, Scrum), números que dá para comprovar.
-3. Objetivo: vaga, área, remoto ou presencial, nacional ou internacional.
-4. Os 2 ou 3 projetos para destacar e o problema real que cada um resolve.
-5. O que é confidencial: nome do sistema, logo da empresa, cliente.
-6. O que esconder: repositórios antigos, exercícios.
+2. O que faz no dia a dia: tecnologias, processos, números comprováveis.
+3. Objetivo: cargo, nível, área, remoto ou presencial, país.
+4. Os 2 ou 3 projetos para destacar e o problema que cada um resolve.
+5. O que é confidencial e o que esconder.
+6. O que usa e o perfil não mostra (testes, Docker, nuvem...).
 
-Use `AskUserQuestion` quando houver opções claras, por exemplo "esconder os repositórios X, Y?". Resposta vaga pede uma pergunta de acompanhamento.
+Use `AskUserQuestion` quando houver opções claras.
 
-### Fase 3: Diagnóstico
-Mostre:
+### Fase 3: Diagnóstico e alinhamento com as vagas
+1. Pesquise de 5 a 10 vagas reais do cargo, do nível e da região e monte a matriz de `references/vagas-alvo.md`.
+2. Mostre: o que está bom, a tabela "Item | As vagas pedem | No seu perfil | Ação" e um plano "hoje" e "próximas semanas".
 
-- o que está bom;
-- uma tabela "Problema | Por que importa | Correção";
-- um plano dividido em "hoje" e "próximas semanas".
-
-Lacuna técnica entra como sugestão de estudo, nunca como conteúdo do currículo. Se o usuário já pediu tudo de uma vez, siga direto.
+Lacuna técnica vira sugestão de estudo, nunca conteúdo do currículo.
 
 ### Fase 4: Construção
-Cada pilar tem um guia próprio. Leia o guia antes de construir.
+Leia o guia de cada pilar antes de construir:
 
-| Entrega | Guia | Modelo pronto |
+| Entrega | Guia | Modelo |
 |---|---|---|
-| Portfólio | `references/portfolio.md` | `modelos/portfolio/` + `exemplos/portfolio-*.png` |
-| README de perfil | `references/readme-perfil.md` | `modelos/readme/README.md`, `modelos/scripts/gerar-svgs.mjs` + `exemplos/readme-perfil.png` |
-| Contribuições ao vivo | `references/contribuicoes-ao-vivo.md` | `modelos/scripts/*.mjs`, `deploy.yml`, `ContribuicoesAoVivo.tsx` |
-| Currículo e revisão | `references/curriculo.md` | `modelos/curriculo/cv.html` + `exemplos/curriculo.png` |
+| Portfólio | `references/portfolio.md` | `modelos/portfolio/`, `exemplos/portfolio-*.png` |
+| README de perfil | `references/readme-perfil.md`, `references/readme-variacoes.md` | `modelos/readme/README.md`, `modelos/scripts/gerar-svgs.mjs`, `exemplos/readme-perfil.png` |
+| Contribuições ao vivo | `references/contribuicoes-ao-vivo.md` | `modelos/scripts/`, `ContribuicoesAoVivo.tsx` |
+| Currículo e revisão | `references/curriculo.md` | `modelos/curriculo/cv.html`, `exemplos/curriculo.png` |
 | LinkedIn | `references/linkedin.md` | `modelos/curriculo/linkedin-exemplo.md` |
-| Extras | `references/extras.md` | (OG image, sitemap, CV em inglês, repo demonstrativo) |
+| Extras | `references/extras.md` | imagem de compartilhamento, sitemap, CV em inglês, repositório demonstrativo |
 
-A ordem que funciona é esta:
-
-1. Dados (perfil, projetos, stack).
-2. Portfólio.
-3. Imagens do README, geradas pelos mesmos scripts do portfólio.
-4. README.
-5. Currículo.
-6. LinkedIn.
-7. Extras.
-
-O portfólio vem antes porque o README e o LinkedIn apontam para ele.
+Ordem: dados, portfólio, imagens do README, README, currículo, LinkedIn, extras. O portfólio vem antes porque os outros apontam para ele.
 
 ### Fase 5: Revisão e publicação
-Rode as revisões da seção seguinte e publique cada pilar. Termine assim:
+Rode `references/checklist-final.md` e publique cada pilar. Termine com:
 
-- **Checklist manual:** o que só o usuário pode fazer, por exemplo fixar repositórios, competências do LinkedIn, foto e capa.
+- **Checklist manual:** o que só o usuário faz (fixar repositórios, foto, capa, Open to Work, recomendações).
 - **Coerência:** cargo, stack, datas e projetos iguais nos 4 pilares.
 - **Não incluído:** o que ficou de fora por falta de confirmação.
 
-## Outras skills que esta usa
+### Fase 6: Plano de evolução
+Com as lacunas da Fase 3, monte o plano de `references/evolucao.md`: o que construir, estudar ou certificar, em ordem de impacto, cada item com "pronto quando". Trabalho grande (um projeto novo) é oferecido como sessão própria.
 
-Chame as skills abaixo pela ferramenta `Skill`, quando estiverem disponíveis, no momento indicado. Se uma não existir na sessão, aplique os critérios dela você mesmo e siga.
+## Outras skills
+
+Chame pela ferramenta `Skill` quando estiverem disponíveis. Se não existir na sessão, aplique os critérios você mesmo.
 
 | Momento | Skill | Para quê |
 |---|---|---|
-| Antes de desenhar o portfólio | `frontend-design:frontend-design` | Identidade visual própria, nada de template. Veja "Design" em `references/portfolio.md` |
-| Com o portfólio no ar | `design:design-critique` e `design:accessibility-review` | Hierarquia, contraste, foco por teclado, leitura no celular |
-| Gráficos (calendário, barras) | `dataviz` | Cores e escalas legíveis no tema escuro |
-| Antes de publicar o código do portfólio | `code-review` (nível medium) e `simplify` | Bugs e código repetido |
-| Textos de botões, chamadas, estados vazios | `design:ux-copy` | Texto curto, que diz o que acontece |
-| Gerar ou ler o PDF do currículo | `anthropic-skills:pdf` | Extrair texto, contar páginas, conferir links |
-| Navegar no LinkedIn e no GitHub | `anthropic-skills:chrome-browser` | Regras do navegador do usuário |
-| Ver o portfólio local | `run` ou `mcp__Claude_Browser__preview_start` | Print em 1366px e 375px, sem rolagem horizontal |
+| Antes de desenhar o portfólio | `frontend-design:frontend-design` | Identidade visual própria |
+| Portfólio no ar | `design:design-critique`, `design:accessibility-review` | Hierarquia, contraste, teclado, celular |
+| Gráficos | `dataviz` | Cores e escalas legíveis |
+| Antes de publicar código | `code-review`, `simplify` | Bugs e repetição |
+| Textos de botões e chamadas | `design:ux-copy` | Texto curto e claro |
+| PDF do currículo | `anthropic-skills:pdf` | Extrair texto, contar páginas, links |
+| LinkedIn e GitHub no navegador | `anthropic-skills:chrome-browser` | Regras do navegador do usuário |
+| Pesquisa de vagas | `WebSearch` (modo `extended`) | Vagas recentes, com links |
+
+## Referências
+
+| Arquivo | Quando ler |
+|---|---|
+| `references/auditoria-checklist.md` | Fases 1 e 3 |
+| `references/vagas-alvo.md` | Fase 3, ou quando perguntarem se o perfil atende às vagas |
+| `references/verificar-projetos.md` | Antes de descrever qualquer projeto |
+| `references/portfolio.md`, `readme-perfil.md`, `readme-variacoes.md`, `contribuicoes-ao-vivo.md`, `curriculo.md`, `linkedin.md`, `extras.md` | Fase 4, o do pilar em construção |
+| `references/checklist-final.md` | Antes de dizer "pronto" |
+| `references/evolucao.md` | Fase 6, ou "o que mais eu posso fazer?" |
+| `references/armadilhas.md` | Antes de publicar no GitHub ou no LinkedIn, e ao trabalhar no Windows |
 
 ## Antes de dizer "pronto"
 
-Rode o checklist de `references/checklist-final.md`. Ele cobre os links do README, os números, os PDFs, o celular, os dados sensíveis e a coerência entre os pilares. Diga ao usuário o que foi conferido e o que não foi.
-
-## Armadilhas já vividas (evite)
-
-- **Imagem sem link no README.** O GitHub faz uma imagem solta abrir o próprio SVG. Toda imagem precisa de `<a href>` para o portfólio (veja `readme-perfil.md`).
-
-- **Conflito de merge no README.** Outra sessão ou o próprio usuário pode editar o repositório ao mesmo tempo.
-  - Antes de commitar, rode `git pull --rebase` e leia o que veio de fora.
-  - Ao resolver um conflito, confira o arquivo inteiro: um cartão de projeto já sumiu assim.
-  - Depois do push, procure `<<<<<<<` no arquivo publicado.
-- **Quebra de linha do Windows (CRLF).** `Replace` em PowerShell com texto de várias linhas falha em silêncio.
-  - Para trocas exatas, use a ferramenta Edit.
-  - Ou normalize antes com `-replace "`r`n","`n"` e confira se a troca aconteceu.
-- **Cache de imagens do GitHub (camo).** Ao trocar uma imagem do README, mude `?v=N` na URL. Imagens servidas pelo GitHub Pages expiram em 10 minutos, as do `raw.githubusercontent` não.
-- **Pastas com colchetes no PowerShell** (`[slug]`): use `-LiteralPath`. Grave arquivos com `[IO.File]::WriteAllText(path, text, (New-Object Text.UTF8Encoding $false))`, sem BOM.
-- **Contagem dupla de commits.** Quando um repositório local também está no GitHub (ex.: `Bardie-App`), coloque o nome dele em `ignorarNoGithub`.
-- **LinkedIn:**
-  - O campo "Sobre" não aceita `form_input`: clique nele e digite.
-  - Nas caixas de texto longas, use `form_input` e confira depois, porque digitar perde letras.
-  - O formulário de nova experiência marca "Atualizar título do perfil" e sobrescreve o título: desmarque, ou restaure depois.
-  - Link em projeto é "Adicionar conteúdo de mídia > Adicionar link". Se a prévia falhar, clique em "Tente novamente".
-- **Fixar repositórios** não tem API: é o usuário que faz, pelo botão "Customize your pins".
-- **Agendamento do GitHub Actions** é pausado depois de 60 dias sem commit no repositório. Avise o usuário.
+Rode `references/checklist-final.md` e diga ao usuário o que foi conferido e o que não foi.

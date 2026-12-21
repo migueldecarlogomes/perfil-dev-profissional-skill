@@ -41,6 +41,16 @@ Rode tudo antes de entregar. Marque o que passou e diga ao usuário o que não d
 - [ ] Projetos internos novos estão na experiência, com o mesmo texto do currículo.
 - [ ] Checklist manual entregue: foto, capa, Open to Work e recomendações.
 
+## Alinhamento com as vagas
+- [ ] Matriz feita com 5 a 10 vagas reais pesquisadas agora, com os links citados na resposta.
+- [ ] Os itens "base" da matriz que o usuário tem aparecem no currículo, no LinkedIn e no portfólio, escritos como nas vagas.
+- [ ] Pelo menos um repositório público fixado na linguagem do cargo-alvo, ou essa lacuna está no plano de evolução.
+- [ ] Nada que o usuário não tem entrou no currículo.
+
+## Imagens
+- [ ] Miniaturas do LinkedIn legíveis em tamanho pequeno e geradas em 2x.
+- [ ] Nenhuma imagem com dado inventado.
+
 ## Dados sensíveis (sempre)
 - [ ] Nenhum título de PR, mensagem de commit, código ou print interno da empresa em lugar público.
 - [ ] Nenhum token, senha, `config.local.json` ou telefone em repositório público. O telefone fica só no PDF, se o usuário quiser.
