@@ -1,4 +1,4 @@
-# perfil-dev-completo
+# perfil-dev-profissional
 
 Skill para agentes de IA (Claude Code, GitHub Copilot, Cursor, Codex e outros) que monta, do zero ou atualizando o que já existe, a presença profissional inteira de quem trabalha com tecnologia, para **qualquer cargo e nível**. Tudo fica ligado entre si:
 
@@ -21,19 +21,19 @@ O exemplo real, feito com esta skill para uma vaga de back-end .NET: [portfólio
 
 | README de perfil | Portfólio |
 |---|---|
-| <img src="skills/perfil-dev-completo/exemplos/readme-perfil.png" width="420" alt="README de perfil do GitHub feito com a skill"> | <img src="skills/perfil-dev-completo/exemplos/portfolio-home.png" width="420" alt="Página inicial do portfólio feito com a skill"> |
+| <img src="skills/perfil-dev-profissional/exemplos/readme-perfil.png" width="420" alt="README de perfil do GitHub feito com a skill"> | <img src="skills/perfil-dev-profissional/exemplos/portfolio-home.png" width="420" alt="Página inicial do portfólio feito com a skill"> |
 
 ## Instalar
 
 Com o [GitHub CLI](https://cli.github.com) (2.90 ou mais novo):
 
 ```shell
-gh skill install migueldecarlogomes/perfil-dev-completo-skill perfil-dev-completo --agent claude-code --scope user
+gh skill install migueldecarlogomes/perfil-dev-profissional-skill perfil-dev-profissional --agent claude-code --scope user
 ```
 
-Troque `claude-code` pelo seu agente (`github-copilot`, `cursor`, `codex`...). Sem o `gh`, copie a pasta `skills/perfil-dev-completo` para a pasta de skills do seu agente, por exemplo `~/.claude/skills/`.
+Troque `claude-code` pelo seu agente (`github-copilot`, `cursor`, `codex`...). Sem o `gh`, copie a pasta `skills/perfil-dev-profissional` para a pasta de skills do seu agente, por exemplo `~/.claude/skills/`.
 
-**No claude.ai (sem terminal):** baixe o arquivo `perfil-dev-completo.skill` da [última versão](https://github.com/migueldecarlogomes/perfil-dev-completo-skill/releases/latest) e envie na área de Skills das configurações do claude.ai. Ali funcionam o currículo, o LinkedIn (textos para colar), a pesquisa de vagas e o plano de evolução. Portfólio, README do GitHub e contribuições precisam de um agente com terminal, como o Claude Code.
+**No claude.ai (sem terminal):** baixe o arquivo `perfil-dev-profissional.skill` da [última versão](https://github.com/migueldecarlogomes/perfil-dev-profissional-skill/releases/latest) e envie na área de Skills das configurações do claude.ai. Ali funcionam o currículo, o LinkedIn (textos para colar), a pesquisa de vagas e o plano de evolução. Portfólio, README do GitHub e contribuições precisam de um agente com terminal, como o Claude Code.
 
 **Requisitos:** git, Node.js 20+ e GitHub CLI (`gh auth login`). Para ler PRs do Azure DevOps, Azure CLI (opcional, só leitura). Para editar o LinkedIn, um agente com acesso ao navegador.
 

@@ -1,14 +1,14 @@
 ---
-name: perfil-dev-completo
+name: perfil-dev-profissional
 description: Cria ou atualiza a presença profissional de quem trabalha com tecnologia (currículo, LinkedIn, portfólio e GitHub), tudo coerente e ligado entre si, para qualquer cargo e nível. Pesquisa vagas reais do cargo-alvo para conferir se o perfil atende ao que os recrutadores pedem e monta um plano do que estudar ou construir. Entrega portfólio Next.js publicado, README de perfil, calendário de contribuições automático, currículo ATS em PT e EN e LinkedIn revisado. Use quando o usuário pedir para criar, revisar ou atualizar currículo, LinkedIn, portfólio ou GitHub, perguntar se o perfil está bom para uma vaga, ou falar em se preparar para vagas.
 license: MIT
 compatibility: Portfólio e GitHub exigem git, Node.js 20+ e GitHub CLI com login. Currículo, LinkedIn e pesquisa de vagas precisam só de busca na web. Azure CLI opcional, só leitura.
 metadata:
-  version: "2.3.1"
+  version: "2.4.0"
   language: pt-BR
 ---
 
-# Perfil dev completo
+# Perfil dev profissional
 
 Monta e mantém os 4 pilares profissionais (**currículo, LinkedIn, portfólio e GitHub**) e confere se eles respondem ao que as vagas do cargo-alvo pedem. Os pilares contam a mesma história e apontam um para o outro.
 
