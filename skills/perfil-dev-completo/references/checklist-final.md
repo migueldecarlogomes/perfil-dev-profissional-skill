@@ -51,6 +51,10 @@ Rode tudo antes de entregar. Marque o que passou e diga ao usuário o que não d
 - [ ] Miniaturas do LinkedIn legíveis em tamanho pequeno e geradas em 2x.
 - [ ] Nenhuma imagem com dado inventado.
 
+## Entrevista
+- [ ] Objetivo, projetos em destaque, o que esconder e o que publicar foram perguntados, não supostos.
+- [ ] As decisões tomadas com as respostas foram explicadas ao usuário antes de construir.
+
 ## Dados sensíveis (sempre)
 - [ ] Nenhum título de PR, mensagem de commit, código ou print interno da empresa em lugar público.
 - [ ] Nenhum token, senha, `config.local.json` ou telefone em repositório público. O telefone fica só no PDF, se o usuário quiser.

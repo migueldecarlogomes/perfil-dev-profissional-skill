@@ -3,7 +3,7 @@ name: perfil-dev-completo
 description: Cria ou atualiza a presença profissional de quem trabalha com tecnologia (currículo, LinkedIn, portfólio e GitHub), tudo coerente e ligado entre si, para qualquer cargo e nível. Pesquisa vagas reais do cargo-alvo para conferir se o perfil atende ao que os recrutadores pedem e monta um plano do que estudar ou construir. Entrega portfólio Next.js publicado, README de perfil, calendário de contribuições automático, currículo ATS em PT e EN e LinkedIn revisado. Use quando o usuário pedir para criar, revisar ou atualizar currículo, LinkedIn, portfólio ou GitHub, perguntar se o perfil está bom para uma vaga, ou falar em se preparar para vagas.
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
   language: pt-BR
 ---
 
@@ -64,17 +64,16 @@ Leia tudo o que existir, com os critérios de `references/auditoria-checklist.md
 
 Entregue até 8 tópicos curtos do que está desatualizado ou incoerente. Ainda não reescreva nada.
 
+Se a pessoa não tem nada, diga isso em uma linha e vá para a Fase 2.
+
 ### Fase 2: Entrevista
-No máximo 6 perguntas numeradas por bloco, só o que o material não responde:
+**Pergunte antes de decidir, sempre**, com ou sem material: objetivo, projetos em destaque, o que esconder, o que publicar. Siga `references/entrevista.md`:
 
-1. O que mudou: emprego, estágio, período da faculdade, cursos.
-2. O que faz no dia a dia: tecnologias, processos, números comprováveis.
-3. Objetivo: cargo, nível, área, remoto ou presencial, país.
-4. Os 2 ou 3 projetos para destacar e o problema que cada um resolve.
-5. O que é confidencial e o que esconder.
-6. O que usa e o perfil não mostra (testes, Docker, nuvem...).
+- um bloco por vez, no máximo 6 perguntas numeradas, começando pelo objetivo;
+- sem material: todos os blocos; com material: só o que ele não responde, mais o objetivo, os limites e a confirmação do que parece desatualizado;
+- `AskUserQuestion` quando houver opções claras.
 
-Use `AskUserQuestion` quando houver opções claras.
+Antes de construir, diga em uma ou duas linhas o que decidiu com as respostas e por quê.
 
 ### Fase 3: Diagnóstico e alinhamento com as vagas
 1. Pesquise de 5 a 10 vagas reais do cargo, do nível e da região e monte a matriz de `references/vagas-alvo.md`.
@@ -126,6 +125,7 @@ Chame pela ferramenta `Skill` quando estiverem disponíveis. Se não existir na 
 | Arquivo | Quando ler |
 |---|---|
 | `references/auditoria-checklist.md` | Fases 1 e 3 |
+| `references/entrevista.md` | Fase 2, sempre: perguntas por bloco e as decisões que saem delas |
 | `references/vagas-alvo.md` | Fase 3, ou quando perguntarem se o perfil atende às vagas |
 | `references/verificar-projetos.md` | Antes de descrever qualquer projeto |
 | `references/portfolio.md`, `readme-perfil.md`, `readme-variacoes.md`, `contribuicoes-ao-vivo.md`, `curriculo.md`, `linkedin.md`, `extras.md` | Fase 4, o do pilar em construção |
