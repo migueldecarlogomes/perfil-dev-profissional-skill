@@ -38,6 +38,7 @@ Problemas que aconteceram de verdade ao montar perfis com esta skill, e como evi
 - Nas caixas de texto longas e nos textos do "Em destaque", use `form_input` e confira depois. A ação `type` perde letras.
 - O formulário de nova experiência marca "Atualizar título do perfil" e sobrescreve o título: desmarque, ou restaure depois.
 - Link em projeto é "Adicionar conteúdo de mídia > Adicionar link". Se a prévia falhar, clique em "Tente novamente".
+- **Página de competências carrega aos poucos** e mostra as mais novas primeiro. Antes de dizer que falta uma competência, role até o fim (repita até o círculo de carregamento sumir) ou procure o nome com `find`. As competências recém-adicionadas passam para o topo, então ofereça fixar as do cargo-alvo em "Principais competências", no Sobre.
 - As referências (`ref_N`) mudam depois de navegar ou salvar: rode `find` de novo antes de clicar.
 - **Miniatura do "Em destaque":** o LinkedIn guarda a prévia antiga do link. Envie a imagem pelo `file_upload` no campo de arquivo que aparece depois de clicar no lápis da miniatura.
 
