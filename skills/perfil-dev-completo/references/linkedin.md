@@ -25,11 +25,11 @@ Veja o exemplo de textos em `modelos/curriculo/linkedin-exemplo.md`. Para usar o
 
 | Campo | Regra |
 |---|---|
-| Título (até 220 caracteres) | Cargo-alvo \| stack principal \| contexto. Ex.: `Desenvolvedor Back-end .NET \| C# · ASP.NET Core · Entity Framework · SQL Server \| Estagiário no BNE`. Ofereça 3 opções |
+| Título (até 220 caracteres) | Cargo-alvo \| stack principal \| contexto. Ex.: `Analista de Dados Júnior \| SQL · Python · Power BI \| Estagiário em <empresa>`. Ofereça 3 opções |
 | Sobre (1.200 a 2.000 caracteres) | Frase de abertura → o que faz hoje → as entregas principais → stack do dia a dia → projeto pessoal → foco → link do portfólio |
 | Experiência | Os mesmos fatos do currículo, um pouco mais narrativos: cargo, tipo (Estágio), datas, cidade e 6 a 8 tópicos |
 | Projetos | Nome, datas, descrição, competências e **mídia com link** (app e repositório). URL direta: `/in/<u>/details/projects/` |
-| Competências | De 10 a 15, as 3 principais primeiro (para back-end .NET: C#, ASP.NET Core, SQL Server) |
+| Competências | De 10 a 15, as 3 principais primeiro (os 3 itens "base" mais citados na pesquisa de `vagas-alvo.md`) |
 | Destaque | Portfólio (link), repositório principal e README de perfil |
 | Foto e capa | Foto profissional. Na capa, uma imagem escura com nome e stack ou uma foto trabalhando (pode ser gerada no estilo do portfólio) |
 | URL | `linkedin.com/in/<nome>` personalizada |
@@ -42,7 +42,7 @@ Veja o exemplo de textos em `modelos/curriculo/linkedin-exemplo.md`. Para usar o
 - **Nova experiência:** o formulário traz "Atualizar título do perfil" marcado e **sobrescreve o título**. Desmarque. Se escapar, restaure o título depois.
 - **URL de novo projeto:** `/details/projects/edit/forms/new` deu erro. Use o botão "Adicionar projeto novo", ou `/add-edit/PROJECT/`.
 - **Link num projeto:** "Adicionar conteúdo de mídia" → "Adicionar link" → cole a URL → "Adicionar". Se a prévia falhar, clique em "Tente novamente". Depois troque o título por um limpo ("Repositório demonstrativo do X no GitHub") e escreva uma descrição de 1 linha → Salvar → Salvar.
-- **Competências, uma por vez:** abra `/in/<u>/skills/edit/forms/new/` e espere uns 6 segundos. Clique no campo **por coordenada**, porque a referência dele só existe depois de um `find`. Digite o nome e use `find` para pegar o botão da opção certa na lista: a primeira opção nem sempre é a certa (para "C#" a primeira foi "C++", e para ".NET" veio ".NET Framework", então digite ".NET Core"). Depois de escolher, rode `find` de novo para pegar as caixas "Estagiário..." e o nome do projeto, marque onde a pessoa usa e Salve. Recarregue a mesma URL para a próxima. Nomes que existem na lista: Microsoft SQL Server, Entity Framework (EF) Core, API REST, Revisão de código, React.js.
+- **Competências, uma por vez:** abra `/in/<u>/skills/edit/forms/new/` e espere uns 6 segundos. Clique no campo **por coordenada**, porque a referência dele só existe depois de um `find`. Digite o nome e use `find` para pegar o botão da opção certa na lista: a primeira opção nem sempre é a certa (para "C#" a primeira foi "C++", e para ".NET" veio ".NET Framework", então digite ".NET Core"). Depois de escolher, rode `find` de novo para pegar as caixas da experiência e do projeto, marque onde a pessoa usa e Salve. Recarregue a mesma URL para a próxima. Nomes que existem na lista: Microsoft SQL Server, Entity Framework (EF) Core, API REST, Revisão de código, React.js.
 - **Certificação:** `/in/<u>/edit/forms/certification/new/`. Escolha o emissor na lista. Mês e ano com `form_input` usando o **valor** da opção (mês "12", não "dezembro"). Depois de salvar, o LinkedIn oferece publicar: clique em **Ignorar**, a não ser que o usuário queira publicar.
 - **Idioma:** `/in/<u>/edit/forms/language/new/`. Digite o idioma, aperte Esc para fechar a lista e use `form_input` no nível (ex.: `LanguageProficiency_NATIVE_OR_BILINGUAL`).
 - **Em destaque:** `/details/featured/` → "+" → "Adicionar link". A prévia quase sempre falha na primeira vez: clique em "Tente novamente". A miniatura vem da imagem de compartilhamento (`og:image`) do site, então um site sem `og:image` fica com um quadro vazio. Para ordenar, use as setas ao lado do "+" e arraste o portfólio para cima.
@@ -53,7 +53,7 @@ Veja o exemplo de textos em `modelos/curriculo/linkedin-exemplo.md`. Para usar o
 
 ## Projeto feito em equipe
 
-Diga o que a pessoa fez, sem tomar o projeto inteiro para ela: "Desenvolvi em equipe o reconhecimento facial do SnackPay" em vez de "Participei do SnackPay" (vago demais) ou "Desenvolvi o SnackPay" (exagero). Use o mesmo texto no currículo, no LinkedIn e no portfólio, inclusive na versão em inglês do portfólio (`src/data/en.ts`).
+Diga o que a pessoa fez, sem tomar o projeto inteiro para ela: "Desenvolvi em equipe o módulo de pagamentos do app" em vez de "Participei do app" (vago demais) ou "Desenvolvi o app" (exagero). Use o mesmo texto no currículo, no LinkedIn e no portfólio, inclusive na versão em inglês do portfólio (`src/data/en.ts`).
 
 ## O que fica com o usuário
 

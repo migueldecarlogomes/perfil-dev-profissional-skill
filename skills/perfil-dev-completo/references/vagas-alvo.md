@@ -9,7 +9,7 @@ Vale para **qualquer cargo e nível**: back-end, front-end, mobile, dados, DevOp
 2. Montar a matriz de palavras-chave
 3. Classificar cada item
 4. Onde cada palavra-chave precisa aparecer (e 4b, cargos que não são de programação)
-5. Exemplo resolvido: back-end .NET (estágio e júnior)
+5. Exemplo de formato: back-end .NET (estágio e júnior)
 6. Como entregar ao usuário
 
 ## 1. Juntar as vagas
@@ -38,7 +38,7 @@ Para cada palavra-chave, veja se o usuário **tem** e se o perfil **mostra**:
 |---|---|
 | Tem e mostra com prova (projeto, repositório, bullet) | Manter |
 | Tem, mas não aparece ou aparece sem prova | Corrigir hoje: incluir no currículo, nas competências do LinkedIn, no portfólio |
-| Tem só fora da stack-alvo (ex.: testes em Node, mas a vaga é .NET) | Mostrar como transferível e sugerir um projeto na stack-alvo |
+| Tem só fora da stack-alvo (ex.: testes numa linguagem, mas a vaga pede outra) | Mostrar como transferível e sugerir um projeto na stack-alvo |
 | Não tem | Vai para o plano de estudo em `evolucao.md`. **Nunca** entra no currículo |
 
 Pergunte antes de classificar algo como "não tem". Ex.: "No estágio você escreve testes? Usa Docker? LINQ?". O material quase nunca responde isso sozinho.
@@ -52,7 +52,7 @@ Pergunte antes de classificar algo como "não tem". Ex.: "No estágio você escr
 | GitHub | Pelo menos um repositório público **na linguagem da vaga**, com README, testes e CI |
 | Portfólio | Página da tecnologia com "onde eu usei" e um projeto que a prove |
 
-O GitHub é o pilar que mais engana: o título diz ".NET", mas os repositórios públicos estão todos em outra linguagem. O tech lead abre o perfil para ver código da stack da vaga. Rode `gh api repos/<u>/<repo>/languages` nos repositórios fixados e compare com a stack-alvo.
+O GitHub é o pilar que mais engana: o título diz uma linguagem, mas os repositórios públicos estão todos em outra. O tech lead abre o perfil para ver código da stack da vaga. Rode `gh api repos/<u>/<repo>/languages` nos repositórios fixados e compare com a stack-alvo.
 
 ## 4b. Quando o cargo não é de programação
 
@@ -66,9 +66,9 @@ GitHub e portfólio mudam de forma, mas a lógica é a mesma: o pilar público p
 | UX / UI | estudo de caso no portfólio (problema, pesquisa, decisões), link do Figma |
 | Segurança | write-ups de CTF, laboratório documentado, certificações |
 
-## 5. Exemplo resolvido: back-end .NET (estágio e júnior)
+## 5. Exemplo de formato: back-end .NET (estágio e júnior)
 
-Um resultado real, feito em dezembro de 2026 com vagas do Brasil. **Não reaproveite a tabela:** ela serve para mostrar o formato. Para outro cargo, ou para o mesmo cargo meses depois, pesquise de novo.
+Dados de mercado de dezembro de 2026, com vagas do Brasil, não de uma pessoa. **Não reaproveite a tabela:** ela serve para mostrar o formato. Para outro cargo, ou para o mesmo cargo meses depois, pesquise de novo.
 
 | Faixa | Itens |
 |---|---|
@@ -91,7 +91,7 @@ O que os recrutadores comentam sobre perfis júnior de .NET:
 
 | Item | As vagas pedem | No seu perfil | Ação |
 |---|---|---|---|
-| C# e ASP.NET Core | base | currículo e LinkedIn, sem código público | criar repositório .NET público |
+| Linguagem principal da vaga | base | só no currículo, sem código público | criar um repositório público nessa linguagem |
 
 **O que corrigi agora:** ...
 **O que depende de você:** ...

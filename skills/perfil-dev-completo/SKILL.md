@@ -3,7 +3,7 @@ name: perfil-dev-completo
 description: Cria ou atualiza a presença profissional de quem trabalha com tecnologia (currículo, LinkedIn, portfólio e GitHub), tudo coerente e ligado entre si, para qualquer cargo e nível. Pesquisa vagas reais do cargo-alvo para conferir se o perfil atende ao que os recrutadores pedem e monta um plano do que estudar ou construir. Entrega portfólio Next.js publicado, README de perfil, calendário de contribuições automático, currículo ATS em PT e EN e LinkedIn revisado. Use quando o usuário pedir para criar, revisar ou atualizar currículo, LinkedIn, portfólio ou GitHub, perguntar se o perfil está bom para uma vaga, ou falar em se preparar para vagas.
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   language: pt-BR
 ---
 
@@ -11,14 +11,14 @@ metadata:
 
 Monta e mantém os 4 pilares profissionais (**currículo, LinkedIn, portfólio e GitHub**) e confere se eles respondem ao que as vagas do cargo-alvo pedem. Os pilares contam a mesma história e apontam um para o outro.
 
-A régua de qualidade é um perfil real feito com esta skill: veja os prints em `exemplos/` e o código em `modelos/`. O exemplo é de back-end .NET, mas a skill vale para qualquer cargo e nível: o que muda de um caso para outro sai da pesquisa de vagas, nunca de uma lista fixa.
+A régua de qualidade visual e de código está nos prints de `exemplos/` e no código de `modelos/`. Eles vieram de um perfil real e servem de padrão de acabamento: troque todos os dados pelos da pessoa atendida. A skill vale para qualquer cargo e nível. O que muda de um caso para outro sai da pesquisa de vagas, nunca de uma lista fixa nem dos modelos.
 
 ## Quando usar
 
 - Criar ou atualizar qualquer um dos pilares, mesmo que só um.
 - Revisar um currículo.
 - "Meu perfil está de acordo com o que os recrutadores pedem?"
-- "O que mais eu posso fazer para conseguir a vaga?"
+- "O que mais eu posso fazer para conseguir a vaga?", "vale fazer curso?", "monta um plano de estudo".
 
 **Não use** para escrever uma candidatura a uma vaga específica (carta, respostas de formulário): ajude direto, com os fatos que esta skill já levantou.
 
@@ -130,7 +130,7 @@ Chame pela ferramenta `Skill` quando estiverem disponíveis. Se não existir na 
 | `references/verificar-projetos.md` | Antes de descrever qualquer projeto |
 | `references/portfolio.md`, `readme-perfil.md`, `readme-variacoes.md`, `contribuicoes-ao-vivo.md`, `curriculo.md`, `linkedin.md`, `extras.md` | Fase 4, o do pilar em construção |
 | `references/checklist-final.md` | Antes de dizer "pronto" |
-| `references/evolucao.md` | Fase 6, ou "o que mais eu posso fazer?" |
+| `references/evolucao.md` | Fase 6, "o que mais eu posso fazer?", cursos ou plano de estudo |
 | `references/armadilhas.md` | Antes de publicar no GitHub ou no LinkedIn, e ao trabalhar no Windows |
 
 ## Antes de dizer "pronto"

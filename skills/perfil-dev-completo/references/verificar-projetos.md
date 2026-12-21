@@ -43,6 +43,6 @@ Zero ocorrências quer dizer que a afirmação sai do texto, ou que você pergun
 ## Entregas de estágio (repositório da empresa)
 
 1. Liste os assuntos dos commits do próprio usuário: `git log --author=... --format=%s`.
-2. Agrupe em áreas, por exemplo "Organograma e equipes", "Cadastro e importação", "Indicadores".
+2. Agrupe em áreas, por exemplo "Cadastro", "Relatórios", "Integrações".
 3. Descreva cada entrega com as suas palavras, em linguagem de negócio. Nunca copie o assunto do commit para um lugar público.
 4. Mostre a lista ao usuário e confirme antes de publicar. Ele decide o que pode sair, inclusive o nome do sistema.

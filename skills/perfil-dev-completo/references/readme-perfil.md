@@ -16,8 +16,8 @@ node scripts/gerar-svgs.mjs ../<usuario>/assets   # gera banner, botões, títul
 ## Estrutura (de cima para baixo, tudo centralizado em `<div align="center">`)
 
 1. **Banner** (`banner.svg`, 840x250):
-   - à esquerda: "Olá, eu sou o", o nome grande, o cargo na cor de destaque e os detalhes ("Estagiário no BNE • ADS na UTP • Curitiba");
-   - à direita: um trecho de código na linguagem principal (`var miguel = new Dev() { Stack = ".NET", ... }`);
+   - à esquerda: "Olá, eu sou o", o nome grande, o cargo na cor de destaque e os detalhes ("cargo atual • curso • cidade");
+   - à direita: um trecho de código na linguagem principal (ex.: um objeto com o nome, a stack e o que a pessoa está aprendendo);
    - **sem foto**, porque o avatar já aparece ao lado e a foto repetida fica estranha.
 2. `<br>` e os **botões** (`botoes/*.svg`, altura 46): "Ver meu portfólio" preenchido na cor de destaque, depois LinkedIn, Currículo e E-mail com contorno. Nunca use link azul solto.
 3. **Título de seção** (`titulos/*.svg`, 840x46): quadradinho de destaque, título e uma linha até o fim. Ponha um `<br>` antes, não dois, senão sobra espaço.

@@ -36,7 +36,7 @@ Veja `curriculo.md`. Linke no portfólio, ao lado do currículo em português.
 
 Serve quando o código não pode ser aberto, mas o recrutador precisa ver que o projeto existe.
 
-- **Repositórios:** o privado guarda o código (ex.: `Bardie-App`). O público (ex.: `Bardie`) tem a mesma árvore de pastas, um README por pasta explicando o que ela faz, a arquitetura e os prints, e nenhum código.
+- **Repositórios:** o privado guarda o código (ex.: `meu-app-privado`). O público (ex.: `meu-app`) tem a mesma árvore de pastas, um README por pasta explicando o que ela faz, a arquitetura e os prints, e nenhum código.
 - **README do repositório público:**
   - logo, nome e frase;
   - selos "Abrir o app" e status;

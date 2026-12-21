@@ -18,7 +18,7 @@ O modelo está em `modelos/curriculo/cv.html` e o print em `exemplos/curriculo.p
 - **Sem dados sensíveis:** CPF, RG, estado civil, endereço completo, foto.
 - **Ensino Médio sai** quando a pessoa já está numa graduação.
 - **Certificações:** uma linha em Habilidades (`Certificações: CCNA: Introdução às Redes — Cisco Networking Academy (12/2026)`), com o mesmo nome e data do LinkedIn. Procure nas publicações do LinkedIn certificados que a pessoa esqueceu de pôr no currículo.
-- **Projeto em equipe:** diga a parte da pessoa ("Desenvolvi em equipe o reconhecimento facial do SnackPay..."), nem vago ("Participei do...") nem exagerado ("Desenvolvi o SnackPay").
+- **Projeto em equipe:** diga a parte da pessoa ("Desenvolvi em equipe o módulo de pagamentos do app..."), nem vago ("Participei do...") nem exagerado ("Desenvolvi o app").
 - **Gerar o PDF** pelo Edge ou Chrome, sem janela:
   ```powershell
   & 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf="$pdf" "file:///$html"
@@ -33,7 +33,7 @@ O modelo está em `modelos/curriculo/cv.html` e o print em `exemplos/curriculo.p
 - **Tópicos:** verbo de ação, depois contexto ou tecnologia, depois o resultado real.
   - 6 a 8 tópicos para a experiência principal, 3 para cada projeto.
   - Mantenha o mesmo tempo verbal: presente só no primeiro tópico do emprego atual ("Desenvolvo..."), passado nos demais ("Criei", "Implementei", "Corrigi").
-- **Palavras-chave:** só as que a pessoa usa de verdade. Sempre que possível, copie os termos da vaga-alvo (ASP.NET Core, Entity Framework Core, SQL Server, APIs REST, Scrum, code review).
+- **Palavras-chave:** só as que a pessoa usa de verdade. Sempre que possível, copie os termos da vaga-alvo (tecnologias, ferramentas e práticas escritas como aparecem nas vagas pesquisadas em `vagas-alvo.md`).
 - **Linguagem simples:** o usuário pediu "nada complexo". Sem "alavancar", "sinergia" ou "soluções robustas".
 - **IA:** a IA fica nas Habilidades ("Claude Code (IA para produtividade)"). No texto dos projetos, o crédito é da pessoa.
   - Não escreva "sozinho".
@@ -43,8 +43,8 @@ O modelo está em `modelos/curriculo/cv.html` e o print em `exemplos/curriculo.p
 
 1. **Leia o PDF de duas formas:** o texto extraído e uma imagem dele.
    - A extração do texto **perde marcadores e espaços**. Antes de aceitar "marcadores inconsistentes" ou "datas sem espaço", olhe a imagem.
-   - Na revisão do Miguel, os dois apontamentos eram falsos.
-2. **Confira cada sugestão contra os fatos.** Sugestões que inventam algo não entram: um "check-in em tempo real" virou "check-in confirmado por GPS e placar ao vivo", que é o que existe no código. Data de início se confirma com o usuário ou com o contrato.
+   - Já aconteceu de os dois apontamentos serem falsos.
+2. **Confira cada sugestão contra os fatos.** Sugestões que inventam algo não entram: um "em tempo real" que o código não tinha foi trocado pelo que existe de fato. Data de início se confirma com o usuário ou com o contrato.
 3. **Aplique o que procede e explique o que não procede**, com o motivo.
 4. **Formato da revisão para o usuário:**
    - veredito;
@@ -59,6 +59,6 @@ Só faça se o usuário mira vagas internacionais ou empresas que pedem currícu
 
 - títulos: Summary, Experience, Projects, Education, Skills;
 - datas `MM/YYYY – Present`;
-- cargo: "Back-end .NET Developer Intern".
+- cargo: o nome que as vagas em inglês usam para o mesmo cargo e nível (ex.: "Software Engineering Intern", "Junior Data Analyst").
 
 Publique como `<nome>-cv-en.pdf` e linke no portfólio.
