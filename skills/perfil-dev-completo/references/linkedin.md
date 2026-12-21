@@ -6,7 +6,20 @@ Veja o exemplo de textos em `modelos/curriculo/linkedin-exemplo.md`. Para usar o
 
 - **Permissão:** editar o LinkedIn publica coisas em nome do usuário. Confirme o que vai mudar, a não ser que ele já tenha autorizado no pedido.
 - **Avisos à rede:** antes de salvar uma experiência nova, desative "Compartilhar com a rede" se o usuário não quiser avisar os contatos.
-- **Leia primeiro:** abra o perfil e leia com `get_page_text`, para saber o que já está lá.
+- **Leia primeiro, seção por seção:** a página principal do perfil não mostra tudo. Leia cada página de detalhes com `get_page_text`: `/in/<u>/details/skills/`, `/experience/`, `/projects/`, `/certifications/`, `/education/`, `/languages/` e `/featured/`. Uma seção vazia não aparece no perfil, então ela passa despercebida se você ler só a página principal.
+- **Leia as publicações também.** Conquistas que a pessoa publicou (certificado, curso, hackathon) muitas vezes não estão na seção certa. Cruze o que aparece nas publicações com Certificações, Projetos e o currículo.
+- **O painel diz muito:** "0 ocorrência em resultados de pesquisa" quase sempre quer dizer que Competências está vazia ou fraca.
+
+## Auditoria do que costuma faltar
+
+| Seção | O que conferir |
+|---|---|
+| Competências | Vazia é o problema mais comum e o que mais pesa na busca. Adicione de 12 a 16 e ligue **cada uma** à experiência ou ao projeto onde é usada |
+| Certificações | Toda certificação citada numa publicação ou no currículo. Mês e ano reais, com o emissor escolhido na lista |
+| Idiomas | Os mesmos do currículo, com o nível certo |
+| Em destaque | Portfólio primeiro, depois o GitHub e o projeto principal. Cada um com título limpo e 1 linha de descrição |
+| Experiência | Projetos internos novos (feitos depois da última edição) e as datas iguais às do currículo e do portfólio |
+| Formação | Para vaga de dev, só a faculdade e o ensino médio. Ensino fundamental sai, com o ok do usuário, porque apagar não tem volta |
 
 ## Campos e o que escrever
 
@@ -29,13 +42,21 @@ Veja o exemplo de textos em `modelos/curriculo/linkedin-exemplo.md`. Para usar o
 - **Nova experiência:** o formulário traz "Atualizar título do perfil" marcado e **sobrescreve o título**. Desmarque. Se escapar, restaure o título depois.
 - **URL de novo projeto:** `/details/projects/edit/forms/new` deu erro. Use o botão "Adicionar projeto novo", ou `/add-edit/PROJECT/`.
 - **Link num projeto:** "Adicionar conteúdo de mídia" → "Adicionar link" → cole a URL → "Adicionar". Se a prévia falhar, clique em "Tente novamente". Depois troque o título por um limpo ("Repositório demonstrativo do X no GitHub") e escreva uma descrição de 1 linha → Salvar → Salvar.
+- **Competências, uma por vez:** abra `/in/<u>/skills/edit/forms/new/` e espere uns 6 segundos. Clique no campo **por coordenada**, porque a referência dele só existe depois de um `find`. Digite o nome e use `find` para pegar o botão da opção certa na lista: a primeira opção nem sempre é a certa (para "C#" a primeira foi "C++", e para ".NET" veio ".NET Framework", então digite ".NET Core"). Depois de escolher, rode `find` de novo para pegar as caixas "Estagiário..." e o nome do projeto, marque onde a pessoa usa e Salve. Recarregue a mesma URL para a próxima. Nomes que existem na lista: Microsoft SQL Server, Entity Framework (EF) Core, API REST, Revisão de código, React.js.
+- **Certificação:** `/in/<u>/edit/forms/certification/new/`. Escolha o emissor na lista. Mês e ano com `form_input` usando o **valor** da opção (mês "12", não "dezembro"). Depois de salvar, o LinkedIn oferece publicar: clique em **Ignorar**, a não ser que o usuário queira publicar.
+- **Idioma:** `/in/<u>/edit/forms/language/new/`. Digite o idioma, aperte Esc para fechar a lista e use `form_input` no nível (ex.: `LanguageProficiency_NATIVE_OR_BILINGUAL`).
+- **Em destaque:** `/details/featured/` → "+" → "Adicionar link". A prévia quase sempre falha na primeira vez: clique em "Tente novamente". A miniatura vem da imagem de compartilhamento (`og:image`) do site, então um site sem `og:image` fica com um quadro vazio. Para ordenar, use as setas ao lado do "+" e arraste o portfólio para cima.
+- **Acrescentar um item na descrição da experiência:** clique na última linha do texto, aperte End, Enter e digite o novo item, sem quebra de linha no texto digitado.
+- **Apagar** (formação, por exemplo): "Editar" → "Excluir formação acadêmica" → confirme. Só com o ok do usuário.
 - **Verificar:** recarregue o perfil e confira o título e a seção editada com `get_page_text`.
 - **Feche a aba** que você abriu.
 
+## Projeto feito em equipe
+
+Diga o que a pessoa fez, sem tomar o projeto inteiro para ela: "Desenvolvi em equipe o reconhecimento facial do SnackPay" em vez de "Participei do SnackPay" (vago demais) ou "Desenvolvi o SnackPay" (exagero). Use o mesmo texto no currículo, no LinkedIn e no portfólio, inclusive na versão em inglês do portfólio (`src/data/en.ts`).
+
 ## O que fica com o usuário
 
-- Competências, porque a ordem é manual e às vezes pede confirmação.
-- Destaque.
 - Foto e capa.
 - Open to Work.
 - Pedir recomendações ao gestor ou aos colegas de equipe.

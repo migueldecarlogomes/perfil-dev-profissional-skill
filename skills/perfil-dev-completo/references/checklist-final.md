@@ -35,7 +35,11 @@ Rode tudo antes de entregar. Marque o que passou e diga ao usuário o que não d
 ## LinkedIn
 - [ ] O título não foi sobrescrito pelo formulário de experiência.
 - [ ] As seções editadas lidas de volta com `get_page_text`.
-- [ ] Checklist manual entregue: competências, Destaque, foto, capa e Open to Work.
+- [ ] Todas as páginas `/details/...` lidas: nenhuma seção importante vazia (Competências, Certificações, Idiomas, Em destaque).
+- [ ] Cada competência ligada à experiência ou ao projeto onde é usada.
+- [ ] Certificações citadas em publicações estão na seção de certificações e no currículo.
+- [ ] Projetos internos novos estão na experiência, com o mesmo texto do currículo.
+- [ ] Checklist manual entregue: foto, capa, Open to Work e recomendações.
 
 ## Dados sensíveis (sempre)
 - [ ] Nenhum título de PR, mensagem de commit, código ou print interno da empresa em lugar público.

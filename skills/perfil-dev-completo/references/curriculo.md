@@ -17,6 +17,8 @@ O modelo está em `modelos/curriculo/cv.html` e o print em `exemplos/curriculo.p
 - **Datas** no formato `mm/aaaa – mm/aaaa` ou `– atual`. Use o mesmo traço e os mesmos espaços em todas.
 - **Sem dados sensíveis:** CPF, RG, estado civil, endereço completo, foto.
 - **Ensino Médio sai** quando a pessoa já está numa graduação.
+- **Certificações:** uma linha em Habilidades (`Certificações: CCNA: Introdução às Redes — Cisco Networking Academy (12/2026)`), com o mesmo nome e data do LinkedIn. Procure nas publicações do LinkedIn certificados que a pessoa esqueceu de pôr no currículo.
+- **Projeto em equipe:** diga a parte da pessoa ("Desenvolvi em equipe o reconhecimento facial do SnackPay..."), nem vago ("Participei do...") nem exagerado ("Desenvolvi o SnackPay").
 - **Gerar o PDF** pelo Edge ou Chrome, sem janela:
   ```powershell
   & 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf="$pdf" "file:///$html"
