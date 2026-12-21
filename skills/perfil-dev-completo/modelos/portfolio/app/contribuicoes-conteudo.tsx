@@ -7,8 +7,8 @@ import { useIdioma } from "@/components/Idioma";
 import { projeto } from "@/data/projetos";
 import { commitsPorMes, contribuicoes, projetosContrib } from "@/lib/contribuicoes";
 
-const NOMES_PT: Record<string, string> = { "bne-outros": "Outros sistemas internos do BNE" };
-const NOMES_EN: Record<string, string> = { "bne-outros": "Other internal BNE systems" };
+const NOMES_PT: Record<string, string> = { "empresa-outros": "Outros sistemas internos" };
+const NOMES_EN: Record<string, string> = { "empresa-outros": "Other internal systems" };
 
 export function ConteudoContribuicoes() {
   const { idioma } = useIdioma();

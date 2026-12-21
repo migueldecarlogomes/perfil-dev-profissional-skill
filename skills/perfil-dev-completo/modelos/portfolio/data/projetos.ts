@@ -21,16 +21,16 @@ export type Projeto = {
 
 export const projetos: Projeto[] = [
   {
-    slug: "bardie",
-    nome: "Bardie",
-    logo: "/projetos/bardie.png",
+    slug: "placar",
+    nome: "Placar",
+    logo: "/projetos/placar.png",
     visibilidade: "Privado",
     tipo: "Projeto pessoal · app",
     periodo: "dez. 2026 – atual",
     resumo: "Jogo competitivo de rolê: check-in num bar de verdade, partida da noite e pontos pelo que você faz lá.",
     topicos: ["nodejs", "hono", "typescript", "postgresql", "postgis", "supabase", "react-native", "expo"],
     problema:
-      "Sair para o bar com os amigos não tem placar. A ideia do Bardie é transformar a noite num jogo: você faz check-in num bar real, entra na partida daquela noite e pontua com sinuca, dardo, truco, karaokê e conhecendo gente.",
+      "Sair para o bar com os amigos não tem placar. A ideia do Placar é transformar a noite num jogo: você faz check-in num bar real, entra na partida daquela noite e pontua com sinuca, dardo, truco, karaokê e conhecendo gente.",
     solucao: [
       "Partida da noite: check-in confirmado pelo GPS, placar ao vivo, feed do que está rolando e votação do MVP.",
       "Salas privadas para aniversário ou rolê em casa, com convite por código, link ou QR.",
@@ -47,24 +47,24 @@ export const projetos: Projeto[] = [
     ],
     stack: ["nodejs", "typescript", "postgresql", "react-native", "github-actions", "git", "claude-code"],
     links: [
-      { rotulo: "Abrir o app", url: "https://bardie-mu.vercel.app" },
-      { rotulo: "Repositório demonstrativo", url: "https://github.com/migueldecarlogomes/Bardie" },
+      { rotulo: "Abrir o app", url: "https://placar-exemplo.vercel.app" },
+      { rotulo: "Repositório demonstrativo", url: "https://github.com/alex-exemplo/Placar" },
     ],
     observacao:
       "Em teste com amigos (a primeira rodada teve 6 pessoas). O repositório público mostra a estrutura real do projeto; o código-fonte fica num repositório privado e eu mostro numa conversa. Desenvolvido com o Claude Code como par de programação.",
-    contribuicoes: "bardie",
+    contribuicoes: "placar",
   },
   {
-    slug: "moveon",
-    nome: "MoveOn",
-    logo: "/projetos/moveon.png",
+    slug: "painelrh",
+    nome: "PainelRH",
+    logo: "/projetos/painelrh.png",
     visibilidade: "Interno",
-    tipo: "Estágio no BNE · sistema interno",
+    tipo: "Estágio na Empresa Exemplo · sistema interno",
     periodo: "jun. 2026 – atual",
-    resumo: "Plataforma interna de gestão de pessoas do BNE: colaboradores, equipes, organograma e indicadores de RH.",
+    resumo: "Plataforma interna de gestão de pessoas da Empresa Exemplo: colaboradores, equipes, organograma e indicadores de RH.",
     topicos: ["csharp", "dotnet", "aspnet-core", "entity-framework", "sql-server", "nextjs"],
     problema:
-      "O RH precisa saber quem está em qual equipe, quem lidera quem, quem entrou e quem saiu, e acompanhar indicadores como o turnover. O MoveOn junta tudo isso num lugar só.",
+      "O RH precisa saber quem está em qual equipe, quem lidera quem, quem entrou e quem saiu, e acompanhar indicadores como o turnover. O PainelRH junta tudo isso num lugar só.",
     solucao: [
       "Entrego funcionalidades de ponta a ponta, da API até a tela, com code review em cada pull request. Os números de commits e PRs ficam no quadro “Minhas contribuições”, sempre atualizados.",
     ],
@@ -124,21 +124,21 @@ export const projetos: Projeto[] = [
     stack: ["csharp", "dotnet", "aspnet-core", "entity-framework", "sql-server", "nextjs", "typescript", "azure-devops", "rider"],
     links: [],
     observacao: "Sistema interno: o código e as telas não são públicos. Aqui estão só as funcionalidades e o que eu fiz.",
-    contribuicoes: "moveon",
+    contribuicoes: "painelrh",
   },
   {
-    slug: "snackpay",
-    nome: "SnackPay",
-    logo: "/projetos/snackpay.png",
+    slug: "cantinaapp",
+    nome: "CantinaApp",
+    logo: "/projetos/cantinaapp.png",
     visibilidade: "Interno",
-    tipo: "Estágio no BNE · sistema interno · em equipe",
+    tipo: "Estágio na Empresa Exemplo · sistema interno · em equipe",
     periodo: "jun. 2026 – out. 2026",
-    resumo: "Lanchonete de autoatendimento dos colaboradores do BNE: compra de salgados, doces e bebidas com Pix, reconhecimento facial num tablet e controle de estoque.",
+    resumo: "Lanchonete de autoatendimento dos colaboradores da Empresa Exemplo: compra de salgados, doces e bebidas com Pix, reconhecimento facial num tablet e controle de estoque.",
     topicos: ["csharp", "dotnet", "aspnet-core", "entity-framework", "sql-server", "nextjs"],
     problema:
-      "Os colaboradores compram lanches dentro da empresa, e alguém precisava saber quem comprou, receber o pagamento e cuidar do estoque. No SnackPay a pessoa se identifica, escolhe o lanche e paga por Pix, e o administrador acompanha estoque, usuários e extrato.",
+      "Os colaboradores compram lanches dentro da empresa, e alguém precisava saber quem comprou, receber o pagamento e cuidar do estoque. No CantinaApp a pessoa se identifica, escolhe o lanche e paga por Pix, e o administrador acompanha estoque, usuários e extrato.",
     solucao: [
-      "Projeto feito em equipe na Escola de TI BNE. Eu trabalhei na API e na tela, principalmente no login, no reconhecimento facial e no fluxo de compra.",
+      "Projeto feito em equipe no Programa de Estágio Exemplo. Eu trabalhei na API e na tela, principalmente no login, no reconhecimento facial e no fluxo de compra.",
     ],
     areas: [
       {
@@ -175,12 +175,12 @@ export const projetos: Projeto[] = [
     ],
     stack: ["csharp", "dotnet", "aspnet-core", "entity-framework", "sql-server", "nextjs", "react", "typescript", "azure-devops"],
     links: [],
-    observacao: "Sistema interno feito em equipe na Escola de TI BNE: o código e as telas não são públicos. Aqui estão só as funcionalidades e a minha parte.",
-    contribuicoes: "snackpay",
+    observacao: "Sistema interno feito em equipe no Programa de Estágio Exemplo: o código e as telas não são públicos. Aqui estão só as funcionalidades e a minha parte.",
+    contribuicoes: "cantinaapp",
   },
   {
     slug: "portfolio",
-    nome: "migueldecarlogomes.github.io",
+    nome: "alex-exemplo.github.io",
     logo: "/projetos/portfolio.svg?v=2",
     visibilidade: "Público",
     tipo: "Projeto pessoal · site",
@@ -198,7 +198,7 @@ export const projetos: Projeto[] = [
       "Um script em Node lê o Git, o GitHub e o Azure DevOps e gera os dados e o calendário de contribuições.",
     ],
     stack: ["nextjs", "typescript", "react", "nodejs", "github-actions"],
-    links: [{ rotulo: "Código", url: "https://github.com/migueldecarlogomes/migueldecarlogomes.github.io" }],
+    links: [{ rotulo: "Código", url: "https://github.com/alex-exemplo/alex-exemplo.github.io" }],
   },
 ];
 

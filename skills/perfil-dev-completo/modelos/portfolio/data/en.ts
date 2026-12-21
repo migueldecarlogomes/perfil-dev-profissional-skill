@@ -3,33 +3,33 @@ import type { Categoria } from "./stack";
 
 export const perfilEn = {
   cargo: ".NET Back-end Developer",
-  cidade: "Curitiba, Brazil",
-  curriculo: "/miguel-de-carlo-gomes-cv-en.pdf",
+  cidade: "City, Brazil",
+  curriculo: "/alex-exemplo-cv-en.pdf",
   resumo:
-    "I build APIs with C# and .NET and enjoy delivering features end to end, from database to UI. Today I intern at BNE, working on MoveOn, the company's internal people management platform.",
+    "I build APIs with C# and .NET and enjoy delivering features end to end, from database to UI. Today I intern at Empresa Exemplo, working on PainelRH, the company's internal people management platform.",
 };
 
 export const experienciaEn = {
   cargo: "Back-end Development Intern",
-  empresa: "BNE (Banco Nacional de Empregos)",
-  programa: "Escola de TI BNE",
+  empresa: "Empresa Exemplo",
+  programa: "Programa de Estágio Exemplo",
   periodo: "Jun 2026 – present",
 };
 
 export const rotasApiEn: { caminho: string; corpo: Json }[] = [
   {
-    caminho: "/miguel",
+    caminho: "/alex",
     corpo: {
-      name: "Miguel de Carlo Gomes",
+      name: "Alex Exemplo",
       role: ".NET Back-end Developer",
-      city: "Curitiba, Brazil",
-      internship: "BNE, Escola de TI",
-      degree: "Systems Analysis & Dev at UTP, 3rd semester",
+      city: "City, Brazil",
+      internship: "Empresa Exemplo",
+      degree: "Systems Analysis & Dev at Universidade Exemplo, 3rd semester",
       available: true,
     },
   },
   {
-    caminho: "/miguel/stack",
+    caminho: "/alex/stack",
     corpo: {
       backend: ["C#", ".NET", "ASP.NET Core", "EF Core", "Node.js"],
       database: ["SQL Server", "PostgreSQL"],
@@ -38,10 +38,10 @@ export const rotasApiEn: { caminho: string; corpo: Json }[] = [
     },
   },
   {
-    caminho: "/miguel/now",
+    caminho: "/alex/now",
     corpo: {
-      workingOn: "MoveOn, people management at BNE",
-      building: "Bardie, social bar game app",
+      workingOn: "PainelRH, people management at Empresa Exemplo",
+      building: "Placar, social bar game app",
       pullRequests: 211,
       focus: "growing stronger in .NET back-end",
     },
@@ -68,12 +68,12 @@ type ProjetoTraducao = {
 };
 
 export const projetosEn: Record<string, ProjetoTraducao> = {
-  bardie: {
+  placar: {
     tipo: "Personal project · app",
     periodo: "Dec 2026 – present",
     resumo: "Competitive night-out game: check in at a real bar, join the evening match, and score points for what you do there.",
     problema:
-      "Going out to a bar with friends doesn't have a scoreboard. Bardie turns the night into a game: check in at a real bar, join that night's match, and earn points through pool, darts, card games, karaoke, and meeting people.",
+      "Going out to a bar with friends doesn't have a scoreboard. Placar turns the night into a game: check in at a real bar, join that night's match, and earn points through pool, darts, card games, karaoke, and meeting people.",
     solucao: [
       "Nightly match: GPS-verified check-in, live leaderboard, activity feed, and MVP voting.",
       "Private rooms for birthdays or house hangouts, with invite by code, link, or QR.",
@@ -92,12 +92,12 @@ export const projetosEn: Record<string, ProjetoTraducao> = {
     observacao:
       "Currently in testing with friends (6 people in the first round). The public repo shows the real project structure; the full source code lives in a private repo that I'm happy to walk through in a call. Built with Claude Code as a pair-programming partner.",
   },
-  moveon: {
-    tipo: "Internship at BNE · internal system",
+  painelrh: {
+    tipo: "Internship at Empresa Exemplo · internal system",
     periodo: "Jun 2026 – present",
-    resumo: "BNE's internal people management platform: employees, teams, org chart, and HR analytics.",
+    resumo: "Empresa Exemplo's internal people management platform: employees, teams, org chart, and HR analytics.",
     problema:
-      "HR needs clear visibility into who belongs to each team, reporting lines, hires and offboarding, and key metrics like turnover. MoveOn brings all of that into a single platform.",
+      "HR needs clear visibility into who belongs to each team, reporting lines, hires and offboarding, and key metrics like turnover. PainelRH brings all of that into a single platform.",
     solucao: [
       "I ship features end to end, from API endpoints to Next.js screens, with code review on every pull request. Commit and PR counts are tracked live in the “My contributions” card.",
     ],
@@ -156,14 +156,14 @@ export const projetosEn: Record<string, ProjetoTraducao> = {
     ],
     observacao: "Internal system: source code and screenshots are private. This page covers only the features and my contributions.",
   },
-  snackpay: {
-    tipo: "Internship at BNE · internal system · team project",
+  cantinaapp: {
+    tipo: "Internship at Empresa Exemplo · internal system · team project",
     periodo: "Jun 2026 – Oct 2026",
-    resumo: "Self-service snack kiosk for BNE employees: buy snacks and drinks with Pix, facial recognition on a tablet, and inventory tracking.",
+    resumo: "Self-service snack kiosk for Empresa Exemplo employees: buy snacks and drinks with Pix, facial recognition on a tablet, and inventory tracking.",
     problema:
-      "Employees buy snacks at the office, so the company needed an effortless way to identify buyers, collect payments, and track stock. With SnackPay, people identify themselves, pick snacks, and pay via Pix while admins monitor inventory, users, and statements.",
+      "Employees buy snacks at the office, so the company needed an effortless way to identify buyers, collect payments, and track stock. With CantinaApp, people identify themselves, pick snacks, and pay via Pix while admins monitor inventory, users, and statements.",
     solucao: [
-      "Team project built during Escola de TI BNE. I worked across both the API and UI, focusing on authentication, facial recognition, and the checkout flow.",
+      "Team project built during Programa de Estágio Exemplo. I worked across both the API and UI, focusing on authentication, facial recognition, and the checkout flow.",
     ],
     areas: [
       {
@@ -198,7 +198,7 @@ export const projetosEn: Record<string, ProjetoTraducao> = {
       "Careful database transaction boundaries: keeping non-purchase side effects outside checkout transactions.",
       "Team workflow with code reviews on every Azure DevOps pull request and containerized Kubernetes deployment.",
     ],
-    observacao: "Internal team project from Escola de TI BNE: source code and UI screenshots are private. This page summarizes the features and my part.",
+    observacao: "Internal team project from Programa de Estágio Exemplo: source code and UI screenshots are private. This page summarizes the features and my part.",
   },
   portfolio: {
     tipo: "Personal project · website",
@@ -230,7 +230,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "C# is Microsoft's strongly typed, object-oriented programming language. It's the core language of the .NET ecosystem, widely used for enterprise systems, APIs, and games.",
     comoUso: [
-      "My daily driver at my internship: business rules, services, and controllers for the MoveOn API.",
+      "My daily driver at my internship: business rules, services, and controllers for the PainelRH API.",
       "Write domain validations such as org-chart cycle prevention and duplicate detection during bulk imports.",
       "Started with desk-checking exercises and the Marmitech API before joining the internship.",
     ],
@@ -240,7 +240,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       ".NET is Microsoft's platform for running C# applications. It provides the runtime, libraries, and tooling to build APIs, web apps, background services, and more.",
     comoUso: [
-      "Work with .NET 8 on the MoveOn API.",
+      "Work with .NET 8 on the PainelRH API.",
       "Use dependency injection to organize services such as People Analytics and JWT handling.",
       "Use ecosystem libraries like AutoMapper (mapping between entities and DTOs) and CsvHelper (parsing CSV spreadsheets).",
     ],
@@ -250,7 +250,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "ASP.NET Core is the .NET framework for building web APIs and applications. It handles HTTP requests, runs middlewares (auth, error handling), and routes traffic to the right controller.",
     comoUso: [
-      "Build REST endpoints for MoveOn: employees, teams, org chart, bulk imports, turnover, and rehires.",
+      "Build REST endpoints for PainelRH: employees, teams, org chart, bulk imports, turnover, and rehires.",
       "Work with JWT authentication and role-based permissions (Master, Admin, HR Admin).",
       "Helped standardize API error responses and harden endpoint security.",
     ],
@@ -260,7 +260,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "Entity Framework Core is an ORM: it maps C# classes to database tables and translates LINQ queries into SQL so code interacts with the database without hand-writing SQL everywhere.",
     comoUso: [
-      "Model MoveOn entities and relationships (employees, teams, direct managers, business units, contract history).",
+      "Model PainelRH entities and relationships (employees, teams, direct managers, business units, contract history).",
       "Fixed a 500 error in team listings by disabling change tracking on read-only queries.",
       "Resolved foreign key violations when unlinking managers from teams.",
     ],
@@ -270,7 +270,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "Node.js is the runtime for running JavaScript (and TypeScript) on the server outside the browser. It's widely used for APIs, automation scripts, and CLI tools.",
     comoUso: [
-      "Bardie's API runs on Node.js 24 with TypeScript and Hono: 22 modules and 170+ routes.",
+      "Placar's API runs on Node.js 24 with TypeScript and Hono: 22 modules and 170+ routes.",
       "Structure every module in layers: routes, Zod validation (schema), business logic (service), and database access (repository).",
       "Every authenticated route runs through auth, per-user rate limiting, and request body size middlewares.",
       "Database access is injected into the API, allowing 52 API tests to run against a fake DB using Node's native test runner.",
@@ -282,7 +282,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "SQL Server is Microsoft's relational database management system. It stores structured data across related tables and answers queries in SQL.",
     comoUso: [
-      "Powers MoveOn: employees, teams, role changes, and contract history.",
+      "Powers PainelRH: employees, teams, role changes, and contract history.",
       "Fixed a SqlDateTime overflow bug during bulk imports of offboarded employees.",
       "Maintain referential integrity when creating, transferring, and offboarding employees.",
     ],
@@ -292,7 +292,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "PostgreSQL is a powerful open-source relational database known for reliability and rich extensions like PostGIS for geospatial queries.",
     comoUso: [
-      "Powers Bardie, hosted on Supabase.",
+      "Powers Placar, hosted on Supabase.",
       "Use Row-Level Security (RLS) policies so every user can only read and modify authorized data.",
       "Use PostGIS to query nearby bars by GPS distance and pg_cron to automatically open and close scheduled matches.",
       "Run migration and policy tests in an in-memory Postgres (PGlite) on every push.",
@@ -303,7 +303,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "Next.js is a React framework for building websites and web apps with file-based routing, server rendering, and static site generation.",
     comoUso: [
-      "MoveOn's front-end is built with Next.js: I built screens for the interactive org chart, bulk import, and turnover dashboard.",
+      "PainelRH's front-end is built with Next.js: I built screens for the interactive org chart, bulk import, and turnover dashboard.",
       "This portfolio is also built with Next.js and exported as a static site.",
     ],
   },
@@ -312,8 +312,8 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "React is a library for building UIs out of reusable components that automatically re-render whenever their data changes.",
     comoUso: [
-      "Built React screens in MoveOn: interactive org chart, bulk import with live preview, and employee profile with contract timeline.",
-      "In Bardie, the entire app is built in React Native using the same component patterns.",
+      "Built React screens in PainelRH: interactive org chart, bulk import with live preview, and employee profile with contract timeline.",
+      "In Placar, the entire app is built in React Native using the same component patterns.",
     ],
   },
   typescript: {
@@ -321,8 +321,8 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "TypeScript adds static types to JavaScript, catching bugs like passing the wrong data shape before the code even runs.",
     comoUso: [
-      "Used across MoveOn's front-end, Bardie's app and API, and this portfolio.",
-      "In Bardie, strict type-checking runs on every push via GitHub Actions.",
+      "Used across PainelRH's front-end, Placar's app and API, and this portfolio.",
+      "In Placar, strict type-checking runs on every push via GitHub Actions.",
     ],
   },
   "react-native": {
@@ -330,7 +330,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "React Native is a framework for building mobile apps with React. With Expo, one codebase targets Android, iOS, and the web.",
     comoUso: [
-      "Bardie is built with Expo and React Native, integrating navigation, camera, GPS, and photo uploads.",
+      "Placar is built with Expo and React Native, integrating navigation, camera, GPS, and photo uploads.",
       "The web build needs to feel great on iPhone, so I fine-tune scrolling, zoom behavior, and mobile browser transitions.",
     ],
   },
@@ -348,7 +348,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "Git is the version control system that tracks code history and lets teams collaborate safely on the same codebase.",
     comoUso: [
-      "Follow a develop → main branching workflow at my internship and on Bardie.",
+      "Follow a develop → main branching workflow at my internship and on Placar.",
       "Use structured commit prefixes by type and layer, such as FEAT[BE] and FIX[FE].",
     ],
   },
@@ -357,7 +357,7 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "GitHub Actions automates workflows on every push — running tests, linting, and builds as continuous integration (CI).",
     comoUso: [
-      "In Bardie, every push runs type-checking, linting, formatting checks, database tests, and the web build.",
+      "In Placar, every push runs type-checking, linting, formatting checks, database tests, and the web build.",
       "A separate scheduled workflow backs up the database automatically.",
     ],
   },
@@ -366,13 +366,13 @@ export const stackEn: Record<string, TecnologiaTraducao> = {
     oQueE:
       "Claude Code is an AI coding agent that operates directly in the terminal and repository — reading code, proposing edits, and running commands.",
     comoUso: [
-      "Use it as a pair programmer and tutor: on Bardie, every change comes with an explanation of how it works, the underlying concept, and why it was chosen.",
+      "Use it as a pair programmer and tutor: on Placar, every change comes with an explanation of how it works, the underlying concept, and why it was chosen.",
       "Author custom skills to automate repetitive tasks in my daily workflow.",
     ],
   },
   rider: {
     desde: "Jun 2026",
     oQueE: "Rider is JetBrains' IDE for .NET — editor, debugger, test runner, and refactoring tools in one place.",
-    comoUso: ["Where I write and debug the MoveOn API every day."],
+    comoUso: ["Where I write and debug the PainelRH API every day."],
   },
 };

@@ -3,7 +3,7 @@ name: perfil-dev-completo
 description: Cria ou atualiza a presença profissional de quem trabalha com tecnologia (currículo, LinkedIn, portfólio e GitHub), tudo coerente e ligado entre si, para qualquer cargo e nível. Pesquisa vagas reais do cargo-alvo para conferir se o perfil atende ao que os recrutadores pedem e monta um plano do que estudar ou construir. Entrega portfólio Next.js publicado, README de perfil, calendário de contribuições automático, currículo ATS em PT e EN e LinkedIn revisado. Use quando o usuário pedir para criar, revisar ou atualizar currículo, LinkedIn, portfólio ou GitHub, perguntar se o perfil está bom para uma vaga, ou falar em se preparar para vagas.
 license: MIT
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
   language: pt-BR
 ---
 
@@ -11,7 +11,7 @@ metadata:
 
 Monta e mantém os 4 pilares profissionais (**currículo, LinkedIn, portfólio e GitHub**) e confere se eles respondem ao que as vagas do cargo-alvo pedem. Os pilares contam a mesma história e apontam um para o outro.
 
-A régua de qualidade visual e de código está nos prints de `exemplos/` e no código de `modelos/`. Eles vieram de um perfil real e servem de padrão de acabamento: troque todos os dados pelos da pessoa atendida. A skill vale para qualquer cargo e nível. O que muda de um caso para outro sai da pesquisa de vagas, nunca de uma lista fixa nem dos modelos.
+A régua de qualidade visual e de código está nos prints de `exemplos/` e no código de `modelos/`. Os modelos vieram de um perfil real, com os dados trocados por uma pessoa fictícia (Alex Exemplo); os prints mostram o perfil real que serviu de referência visual. Os dois servem de padrão de acabamento: troque todos os dados pelos da pessoa atendida. A skill vale para qualquer cargo e nível. O que muda de um caso para outro sai da pesquisa de vagas, nunca de uma lista fixa nem dos modelos.
 
 ## Quando usar
 

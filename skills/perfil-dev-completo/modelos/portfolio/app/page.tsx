@@ -14,8 +14,8 @@ import { categorias, stack } from "@/data/stack";
 export default function Inicio() {
   const { idioma } = useIdioma();
   const en = idioma === "en";
-  const moveon = projeto("moveon");
-  const moveonAreas = en ? (projetosEn.moveon.areas ?? moveon?.areas) : moveon?.areas;
+  const painelrh = projeto("painelrh");
+  const painelrhAreas = en ? (projetosEn.painelrh.areas ?? painelrh?.areas) : painelrh?.areas;
   const exp = en ? experienciaEn : experiencia;
 
   return (
@@ -29,7 +29,7 @@ export default function Inicio() {
               <img src={perfil.avatar} alt={en ? `Photo of ${perfil.nome}` : `Foto de ${perfil.nome}`} width={56} height={56} className="h-14 w-14 rounded-full" />
             </a>
             <p className="text-suave">
-              {en ? `Hi, I’m Miguel. Based in ${perfilEn.cidade}.` : `Olá, eu sou o Miguel. Moro em ${perfil.cidade}.`}
+              {en ? `Hi, I’m Alex. Based in ${perfilEn.cidade}.` : `Olá, eu sou o Alex. Moro em ${perfil.cidade}.`}
             </p>
           </div>
           <h1 className="titulo mt-7 text-[clamp(3rem,7vw,5.6rem)]">
@@ -56,7 +56,7 @@ export default function Inicio() {
       </section>
 
       {/* O estágio, com tudo o que eu entreguei agrupado por área */}
-      {moveonAreas && (
+      {painelrhAreas && (
         <section className="rounded-[28px] bg-cartao px-6 py-12 md:px-12 md:py-16">
           <div className="grid gap-6 md:grid-cols-[1fr_1.6fr] md:gap-12">
             <div>
@@ -69,20 +69,20 @@ export default function Inicio() {
               <p className="mt-4">
                 {en ? (
                   <>
-                    I work on <strong>MoveOn</strong>, the company’s internal people management platform, shipping every feature from the C# API to the Next.js UI.
+                    I work on <strong>PainelRH</strong>, the company’s internal people management platform, shipping every feature from the C# API to the Next.js UI.
                   </>
                 ) : (
                   <>
-                    Trabalho no <strong>MoveOn</strong>, o sistema de gestão de pessoas da empresa, entregando cada funcionalidade da API em C# até a tela em Next.js.
+                    Trabalho no <strong>PainelRH</strong>, o sistema de gestão de pessoas da empresa, entregando cada funcionalidade da API em C# até a tela em Next.js.
                   </>
                 )}
               </p>
-              <Link href="/projetos/moveon/" className="mt-6 inline-block font-medium text-destaque underline underline-offset-4 hover:text-tinta">
-                {en ? "See the MoveOn page" : "Ver a página do MoveOn"}
+              <Link href="/projetos/painelrh/" className="mt-6 inline-block font-medium text-destaque underline underline-offset-4 hover:text-tinta">
+                {en ? "See the PainelRH page" : "Ver a página do PainelRH"}
               </Link>
             </div>
             <div className="grid gap-x-10 gap-y-9 sm:grid-cols-2">
-              {moveonAreas.map((a) => (
+              {painelrhAreas.map((a) => (
                 <div key={a.titulo}>
                   <h3 className="titulo text-2xl">{a.titulo}</h3>
                   <ul className="lista mt-3 text-[15px] leading-relaxed text-suave">

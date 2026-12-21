@@ -1,7 +1,7 @@
 // Gera as imagens SVG com a identidade do portfólio (tema escuro, Bricolage Grotesque + Instrument Sans):
 //   - public/contribuicoes.svg: calendário de commits, a partir de src/data/contribuicoes.json
 //   - as peças do README do perfil (banner, botões, títulos, cartões), se receber a pasta de destino:
-//       node scripts/gerar-svgs.mjs ../migueldecarlogomes/assets
+//       node scripts/gerar-svgs.mjs ../alex-exemplo/assets
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -112,7 +112,7 @@ if (destino) {
     // Sem foto (ela já aparece no avatar do perfil): no lugar, um trecho de C# com o que eu faço.
     const T = 15, LH = 25, X0 = 532, Y0 = 82;
     const tokens = [
-      [["var ", "#ffb3b5"], ["miguel", C.texto], [" = ", C.suave], ["new ", "#ffb3b5"], ["Dev", "#5ee0c8"], ["()", C.suave]],
+      [["var ", "#ffb3b5"], ["alex", C.texto], [" = ", C.suave], ["new ", "#ffb3b5"], ["Dev", "#5ee0c8"], ["()", C.suave]],
       [["{", C.suave]],
       [["  Stack", C.texto], [" = ", C.suave], ["\".NET\"", C.string], [",", C.suave]],
       [["  Banco", C.texto], [" = ", C.suave], ["\"SQL Server\"", C.string], [",", C.suave]],
@@ -130,11 +130,11 @@ if (destino) {
       `<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="${C.cartao}" stroke="${C.linha}"/>` +
       `<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="24" fill="url(#g)"/>` +
       texto(fonte.textoMedio, "Olá, eu sou o", 44, 70, 18, C.suave) +
-      texto(fonte.titulo, "Miguel de Carlo Gomes", 42, 120, 40, C.texto, { espaco: -0.035 }) +
+      texto(fonte.titulo, "Alex Exemplo", 42, 120, 40, C.texto, { espaco: -0.035 }) +
       texto(fonte.tituloMedio, "Desenvolvedor back-end .NET", 44, 160, 24, C.destaque, { espaco: -0.02 }) +
-      texto(fonte.texto, "Estagiário no BNE  •  ADS na UTP  •  Curitiba", 44, 200, 15, C.suave) +
+      texto(fonte.texto, "Estagiário na Empresa Exemplo  •  ADS na Universidade Exemplo  •  Cidade", 44, 200, 15, C.suave) +
       codigo;
-    salvar("banner.svg", svg(W, H, corpo, "Miguel de Carlo Gomes, desenvolvedor back-end .NET"));
+    salvar("banner.svg", svg(W, H, corpo, "Alex Exemplo, desenvolvedor back-end .NET"));
   }
 
   // Botões
@@ -190,24 +190,24 @@ if (destino) {
       chips;
     salvar(`projetos/${nome}.svg`, svg(W, H, corpo, `${titulo}: ${descricao}`));
   };
-  cartao("bardie", {
-    logo: "projetos/bardie.png",
+  cartao("placar", {
+    logo: "projetos/placar.png",
     tipo: "Projeto pessoal",
-    titulo: "Bardie",
+    titulo: "Placar",
     descricao: "Jogo de rolê: check-in num bar de verdade, partida da noite e pontos pelo que você faz lá.",
     techs: [["Node.js", "#5fa04e"], ["TypeScript", "#3178c6"], ["PostgreSQL", "#4169e1"]],
   });
-  cartao("moveon", {
-    logo: "projetos/moveon.png",
-    tipo: "Estágio no BNE",
-    titulo: "MoveOn",
+  cartao("painelrh", {
+    logo: "projetos/painelrh.png",
+    tipo: "Estágio na Empresa Exemplo",
+    titulo: "PainelRH",
     descricao: "Gestão de pessoas: organograma, importação em lote, turnover e readmissão, da API até a tela.",
     techs: [["C#", "#a179dc"], ["ASP.NET Core", "#7b61ff"], ["SQL Server", "#cc2927"]],
   });
-  cartao("snackpay", {
-    logo: "projetos/snackpay.png",
-    tipo: "Estágio no BNE · em equipe",
-    titulo: "SnackPay",
+  cartao("cantinaapp", {
+    logo: "projetos/cantinaapp.png",
+    tipo: "Estágio na Empresa Exemplo · em equipe",
+    titulo: "CantinaApp",
     descricao: "Lanchonete de autoatendimento: compra com Pix e reconhecimento facial num tablet.",
     techs: [["C#", "#a179dc"], ["ASP.NET Core", "#7b61ff"], ["Next.js", "#e6e6e6"]],
   });
@@ -216,9 +216,9 @@ if (destino) {
   {
     const W = 840;
     const campos = [
-      ["trabalhando", "MoveOn, gestão de pessoas do BNE"],
-      ["construindo", "Bardie, app de jogo social em bares"],
-      ["estudando", "ADS na UTP, 3º período"],
+      ["trabalhando", "PainelRH, gestão de pessoas da Empresa Exemplo"],
+      ["construindo", "Placar, app de jogo social em bares"],
+      ["estudando", "ADS na Universidade Exemplo, 3º período"],
       ["foco", "me consolidar no back-end .NET"],
     ];
     const T = 15, L = 26, y0 = 96, H = y0 + (campos.length + 1) * L + 30;
@@ -233,7 +233,7 @@ if (destino) {
       json += texto(fonte.mono, `"${v}"${i < campos.length - 1 ? "," : ""}`, x, y, T, C.string);
     });
     json += texto(fonte.mono, "}", 32, y0 + (campos.length + 1) * L, T, C.texto);
-    const metodo = "GET /miguel/agora";
+    const metodo = "GET /alex/agora";
     const wChip = largura(fonte.mono, metodo, 14) + 28;
     const corpo =
       `<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="20" fill="${C.cartao}" stroke="${C.linha}"/>` +
@@ -242,6 +242,6 @@ if (destino) {
       `<circle cx="${r(wChip + 44)}" cy="37" r="5" fill="${C.verde}"/>` +
       texto(fonte.mono, "200 OK", wChip + 56, 42, 13, C.suave) +
       json;
-    salvar("agora.svg", svg(W, H, corpo, "Agora: estágio no MoveOn, construindo o Bardie, ADS na UTP, foco em back-end .NET"));
+    salvar("agora.svg", svg(W, H, corpo, "Agora: estágio no PainelRH, construindo o Placar, ADS na Universidade Exemplo, foco em back-end .NET"));
   }
 }

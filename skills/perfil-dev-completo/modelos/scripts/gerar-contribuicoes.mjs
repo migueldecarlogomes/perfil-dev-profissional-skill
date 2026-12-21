@@ -26,8 +26,8 @@ const AZURE_EMAIL = config.azure.email;
 const AZURE_PROJETOS = config.azure.projetos;
 // Repositórios locais (privados ou da empresa). Cada um soma no projeto indicado.
 const REPOS_LOCAIS = config.reposLocais;
-// Repositórios do Azure de cada projeto da empresa (ex.: { "moveon": ["MoveOn-API"] }); o resto vira "outros sistemas do BNE".
-const REPOS_AZURE_PROJETO = config.azure.reposPorProjeto ?? { moveon: config.azure.reposQueContamComoMoveOn ?? [] };
+// Repositórios do Azure de cada projeto da empresa (ex.: { "painelrh": ["PainelRH-API"] }); o resto vira "outros sistemas da Empresa Exemplo".
+const REPOS_AZURE_PROJETO = config.azure.reposPorProjeto ?? { painelrh: config.azure.reposQueContamComoPainelRH ?? [] };
 const PROJETOS_EMPRESA = Object.keys(REPOS_AZURE_PROJETO);
 // Repositórios públicos do GitHub que não entram (exercícios, privados e o próprio README de perfil).
 const IGNORAR_GITHUB = config.ignorarNoGithub;
@@ -84,7 +84,7 @@ for (const proj of AZURE_PROJETOS) {
   );
   if (!lista) continue;
   for (const pr of lista) {
-    const id = PROJETOS_EMPRESA.find((p) => REPOS_AZURE_PROJETO[p].includes(pr.repository.name)) ?? "bne-outros";
+    const id = PROJETOS_EMPRESA.find((p) => REPOS_AZURE_PROJETO[p].includes(pr.repository.name)) ?? "empresa-outros";
     projeto(id).prs++;
     somar(prsPorMes, pr.creationDate.slice(0, 7));
     prsTotal++;

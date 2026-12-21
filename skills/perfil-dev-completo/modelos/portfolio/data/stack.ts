@@ -26,11 +26,11 @@ export const stack: Tecnologia[] = [
     oQueE:
       "C# é uma linguagem de programação da Microsoft, fortemente tipada e orientada a objetos. É a linguagem principal do ecossistema .NET e muito usada em sistemas corporativos, APIs e jogos.",
     comoUso: [
-      "É a linguagem do meu dia a dia no estágio: regras de negócio, serviços e controllers da API do MoveOn.",
+      "É a linguagem do meu dia a dia no estágio: regras de negócio, serviços e controllers da API do PainelRH.",
       "Escrevo validações de domínio, como a prevenção de ciclos na hierarquia do organograma e a detecção de duplicados na importação em lote.",
       "Comecei com exercícios de teste de mesa e com a API do Marmitech antes do estágio.",
     ],
-    projetos: ["moveon"],
+    projetos: ["painelrh"],
   },
   {
     slug: "dotnet",
@@ -42,11 +42,11 @@ export const stack: Tecnologia[] = [
     oQueE:
       ".NET é a plataforma da Microsoft para rodar aplicações escritas em C#. Ela traz o runtime, as bibliotecas e as ferramentas para criar APIs, sites, serviços e apps.",
     comoUso: [
-      "Trabalho com .NET 8 na API do MoveOn.",
+      "Trabalho com .NET 8 na API do PainelRH.",
       "Uso injeção de dependência para organizar serviços, como o de People Analytics e o de JWT.",
       "Uso bibliotecas do ecossistema como AutoMapper (conversão entre entidades e DTOs) e CsvHelper (leitura de planilhas CSV).",
     ],
-    projetos: ["moveon"],
+    projetos: ["painelrh"],
   },
   {
     slug: "aspnet-core",
@@ -58,11 +58,11 @@ export const stack: Tecnologia[] = [
     oQueE:
       "ASP.NET Core é o framework do .NET para construir APIs e aplicações web. Ele recebe as requisições HTTP, passa pelos middlewares (autenticação, erros) e entrega para o controller certo.",
     comoUso: [
-      "Desenvolvo endpoints REST do MoveOn: colaboradores, equipes, organograma, importação em lote, turnover e readmissão.",
+      "Desenvolvo endpoints REST do PainelRH: colaboradores, equipes, organograma, importação em lote, turnover e readmissão.",
       "Trabalho com autenticação JWT e perfis de permissão (Master, Admin, Admin RH).",
       "Ajudei a padronizar as respostas de erro da API e a reforçar a segurança dos endpoints.",
     ],
-    projetos: ["moveon"],
+    projetos: ["painelrh"],
   },
   {
     slug: "entity-framework",
@@ -74,11 +74,11 @@ export const stack: Tecnologia[] = [
     oQueE:
       "Entity Framework Core é um ORM: ele traduz classes C# em tabelas do banco e consultas LINQ em SQL, para que o código fale com o banco sem escrever SQL à mão o tempo todo.",
     comoUso: [
-      "Modelo entidades e relacionamentos do MoveOn (colaborador, equipe, líder direto, unidade de negócio, histórico contratual).",
+      "Modelo entidades e relacionamentos do PainelRH (colaborador, equipe, líder direto, unidade de negócio, histórico contratual).",
       "Corrigi um erro 500 na listagem de equipes desativando o tracking de entidades que não precisavam ser rastreadas.",
       "Resolvi violações de chave estrangeira ao desvincular líderes de equipes.",
     ],
-    projetos: ["moveon"],
+    projetos: ["painelrh"],
   },
   {
     slug: "nodejs",
@@ -90,13 +90,13 @@ export const stack: Tecnologia[] = [
     oQueE:
       "Node.js é o ambiente que roda JavaScript (e TypeScript) fora do navegador, no servidor. É muito usado para APIs, scripts e ferramentas de linha de comando.",
     comoUso: [
-      "A API do Bardie é em Node.js 24 com TypeScript e o framework Hono: são 22 módulos e mais de 170 rotas.",
+      "A API do Placar é em Node.js 24 com TypeScript e o framework Hono: são 22 módulos e mais de 170 rotas.",
       "Organizo cada módulo em camadas: rotas, validação com Zod (schema), regras de negócio (service) e acesso ao banco (repository).",
       "Toda rota depois do login passa por middlewares de autenticação, limite de pedidos por pessoa e limite de tamanho do corpo.",
       "O acesso ao banco é injetado na API, então os 52 testes da API rodam com um banco falso usando o test runner nativo do Node.",
       "Em produção, a mesma API roda como função serverless na Vercel; também escrevo scripts em Node, como a importação de horários dos bares.",
     ],
-    projetos: ["bardie"],
+    projetos: ["placar"],
   },
   {
     slug: "sql-server",
@@ -108,11 +108,11 @@ export const stack: Tecnologia[] = [
     oQueE:
       "SQL Server é o banco de dados relacional da Microsoft. Guarda os dados em tabelas ligadas por chaves e responde consultas em SQL.",
     comoUso: [
-      "É o banco do MoveOn: colaboradores, equipes, movimentações e histórico contratual.",
+      "É o banco do PainelRH: colaboradores, equipes, movimentações e histórico contratual.",
       "Corrigi um overflow de data (SqlDateTime) na importação em lote de desligados.",
       "Trato integridade entre tabelas na hora de criar, mover e desligar colaboradores.",
     ],
-    projetos: ["moveon"],
+    projetos: ["painelrh"],
   },
   {
     slug: "postgresql",
@@ -124,12 +124,12 @@ export const stack: Tecnologia[] = [
     oQueE:
       "PostgreSQL é um banco de dados relacional open source, conhecido pela robustez e pelas extensões, como o PostGIS para dados geográficos.",
     comoUso: [
-      "É o banco do Bardie, hospedado no Supabase.",
+      "É o banco do Placar, hospedado no Supabase.",
       "Uso regras de acesso por linha (RLS) para que cada usuário só veja e altere o que pode.",
       "Uso PostGIS para buscar bares por distância e pg_cron para abrir e fechar partidas sozinhas pelo horário.",
       "Testo as migrações e as regras do banco num Postgres em memória (PGlite) a cada envio.",
     ],
-    projetos: ["bardie"],
+    projetos: ["placar"],
   },
   {
     slug: "nextjs",
@@ -141,10 +141,10 @@ export const stack: Tecnologia[] = [
     oQueE:
       "Next.js é um framework de React para criar sites e aplicações web, com rotas por pastas, renderização no servidor e geração de páginas estáticas.",
     comoUso: [
-      "O front-end do MoveOn é em Next.js: fiz as telas do organograma interativo, do cadastro em lote e do dashboard de turnover.",
+      "O front-end do PainelRH é em Next.js: fiz as telas do organograma interativo, do cadastro em lote e do dashboard de turnover.",
       "Este portfólio também é em Next.js, gerado como site estático.",
     ],
-    projetos: ["moveon", "portfolio"],
+    projetos: ["painelrh", "portfolio"],
   },
   {
     slug: "react",
@@ -156,10 +156,10 @@ export const stack: Tecnologia[] = [
     oQueE:
       "React é uma biblioteca para construir interfaces a partir de componentes: pedaços de tela que recebem dados e se atualizam sozinhos quando esses dados mudam.",
     comoUso: [
-      "Telas do MoveOn em React: organograma interativo, cadastro em lote com pré-visualização e perfil com linha do tempo contratual.",
-      "No Bardie, o app inteiro é em React Native, que usa os mesmos conceitos.",
+      "Telas do PainelRH em React: organograma interativo, cadastro em lote com pré-visualização e perfil com linha do tempo contratual.",
+      "No Placar, o app inteiro é em React Native, que usa os mesmos conceitos.",
     ],
-    projetos: ["moveon", "bardie"],
+    projetos: ["painelrh", "placar"],
   },
   {
     slug: "typescript",
@@ -171,10 +171,10 @@ export const stack: Tecnologia[] = [
     oQueE:
       "TypeScript é JavaScript com tipos. Os tipos pegam erros antes de o código rodar, como chamar uma função com o dado errado.",
     comoUso: [
-      "Front-end do MoveOn, app e API do Bardie, e este portfólio.",
-      "No Bardie, a checagem de tipos roda a cada envio no GitHub Actions.",
+      "Front-end do PainelRH, app e API do Placar, e este portfólio.",
+      "No Placar, a checagem de tipos roda a cada envio no GitHub Actions.",
     ],
-    projetos: ["bardie", "moveon", "portfolio"],
+    projetos: ["placar", "painelrh", "portfolio"],
   },
   {
     slug: "react-native",
@@ -186,10 +186,10 @@ export const stack: Tecnologia[] = [
     oQueE:
       "React Native é um framework para criar apps de celular com React. Com o Expo, o mesmo código roda no Android, no iPhone e no navegador.",
     comoUso: [
-      "O Bardie é feito em Expo e React Native, com navegação, câmera, GPS e upload de fotos.",
+      "O Placar é feito em Expo e React Native, com navegação, câmera, GPS e upload de fotos.",
       "A versão web precisa funcionar bem no iPhone, então cuido de detalhes como rolagem, zoom e transições no navegador.",
     ],
-    projetos: ["bardie"],
+    projetos: ["placar"],
   },
   {
     slug: "azure-devops",
@@ -204,7 +204,7 @@ export const stack: Tecnologia[] = [
       "Acompanho as sprints em Scrum pelo Boards e vinculo cada entrega a uma task.",
       "Já concluí mais de 200 pull requests, com code review e fluxo develop → main.",
     ],
-    projetos: ["moveon"],
+    projetos: ["painelrh"],
   },
   {
     slug: "git",
@@ -216,10 +216,10 @@ export const stack: Tecnologia[] = [
     oQueE:
       "Git é o sistema de controle de versão que guarda o histórico de cada mudança no código e permite que várias pessoas trabalhem no mesmo projeto sem se atropelar.",
     comoUso: [
-      "Uso o fluxo develop → main no estágio e no Bardie.",
+      "Uso o fluxo develop → main no estágio e no Placar.",
       "Sigo um padrão de mensagens de commit por tipo e camada, como FEAT[BE] e FIX[FE].",
     ],
-    projetos: ["moveon", "bardie"],
+    projetos: ["painelrh", "placar"],
   },
   {
     slug: "github-actions",
@@ -231,10 +231,10 @@ export const stack: Tecnologia[] = [
     oQueE:
       "GitHub Actions roda tarefas automáticas no GitHub a cada envio de código, como testes e build. É a chamada integração contínua (CI).",
     comoUso: [
-      "No Bardie, cada envio roda checagem de tipos, lint, formatação, testes do banco e o build da versão web.",
+      "No Placar, cada envio roda checagem de tipos, lint, formatação, testes do banco e o build da versão web.",
       "Outro workflow faz a cópia de segurança do banco.",
     ],
-    projetos: ["bardie"],
+    projetos: ["placar"],
   },
   {
     slug: "claude-code",
@@ -246,10 +246,10 @@ export const stack: Tecnologia[] = [
     oQueE:
       "Claude Code é um agente de IA para programação que trabalha direto no terminal e no repositório: lê o código, propõe mudanças e roda comandos.",
     comoUso: [
-      "Uso como par de programação e como professor: no Bardie, cada mudança vem com a explicação de como funciona, o conceito por trás e o porquê da escolha.",
+      "Uso como par de programação e como professor: no Placar, cada mudança vem com a explicação de como funciona, o conceito por trás e o porquê da escolha.",
       "Crio skills próprias para automatizar tarefas repetidas do meu fluxo de trabalho.",
     ],
-    projetos: ["bardie"],
+    projetos: ["placar"],
   },
   {
     slug: "rider",
@@ -259,8 +259,8 @@ export const stack: Tecnologia[] = [
     categoria: "Ferramentas",
     desde: "jul. 2026",
     oQueE: "Rider é a IDE da JetBrains para .NET: editor, depurador, testes e refatoração num lugar só.",
-    comoUso: ["É onde desenvolvo e depuro a API do MoveOn no dia a dia."],
-    projetos: ["moveon"],
+    comoUso: ["É onde desenvolvo e depuro a API do PainelRH no dia a dia."],
+    projetos: ["painelrh"],
   },
 ];
 

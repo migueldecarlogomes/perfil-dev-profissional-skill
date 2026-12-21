@@ -22,11 +22,11 @@ export function Cabecalho() {
     <header className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-5 md:px-8">
       {naHome ? (
         <a href={perfil.github} className="titulo text-2xl">
-          Miguel<span className="text-destaque">.</span>
+          Alex<span className="text-destaque">.</span>
         </a>
       ) : (
         <Link href="/" className="titulo text-2xl">
-          Miguel<span className="text-destaque">.</span>
+          Alex<span className="text-destaque">.</span>
         </Link>
       )}
       <nav aria-label={en ? "Main navigation" : "Principal"} className="flex items-center gap-1.5 text-[15px] sm:gap-2">

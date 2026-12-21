@@ -1,6 +1,8 @@
 # Modelos
 
-Estes são os arquivos reais do perfil do Miguel de Carlo Gomes, em produção em https://migueldecarlogomes.github.io e https://github.com/migueldecarlogomes. Use-os como ponto de partida e **troque todos os dados pessoais**: nome, links, e-mail, projetos, cores de destaque e o usuário do GitHub em `dados-github.mjs`.
+Estes arquivos vêm de um perfil real em produção, com os dados trocados por uma pessoa fictícia: **Alex Exemplo** (usuário `alex-exemplo`, e-mail `alex@exemplo.com`), estagiário na **Empresa Exemplo**, estudante na **Universidade Exemplo**. Os projetos (`Placar`, `PainelRH`, `CantinaApp`), os números e os links também são fictícios. O código e o acabamento são os de verdade.
+
+Use-os como ponto de partida e **troque tudo pelos dados da pessoa atendida**: nome, usuário do GitHub (inclusive em `dados-github.mjs` e em `lib/contribuicoes.ts`), links, e-mail, projetos, números e cores de destaque. Nada de Alex Exemplo pode sobrar no resultado.
 
 | Pasta | O que tem |
 |---|---|
