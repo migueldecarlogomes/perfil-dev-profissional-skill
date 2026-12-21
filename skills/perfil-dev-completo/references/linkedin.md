@@ -26,7 +26,7 @@ Veja o exemplo de textos em `modelos/curriculo/linkedin-exemplo.md`. Para usar o
 | Campo | Regra |
 |---|---|
 | Título (até 220 caracteres) | Cargo-alvo \| stack principal \| contexto. Ex.: `Analista de Dados Júnior \| SQL · Python · Power BI \| Estagiário em <empresa>`. Ofereça 3 opções |
-| Sobre (1.200 a 2.000 caracteres) | Frase de abertura → o que faz hoje → as entregas principais → stack do dia a dia → projeto pessoal → foco → link do portfólio |
+| Sobre (o campo aceita até 2.600 caracteres; mire em 1.200 a 2.000) | Frase de abertura → o que faz hoje → as entregas principais → stack do dia a dia → projeto pessoal → foco (pule se a pessoa procura em segredo) → link do portfólio |
 | Experiência | Os mesmos fatos do currículo, um pouco mais narrativos: cargo, tipo (Estágio), datas, cidade e 6 a 8 tópicos |
 | Projetos | Nome, datas, descrição, competências e **mídia com link** (app e repositório). URL direta: `/in/<u>/details/projects/` |
 | Competências | De 10 a 15, as 3 principais primeiro (os 3 itens "base" mais citados na pesquisa de `vagas-alvo.md`) |
@@ -54,6 +54,17 @@ Veja o exemplo de textos em `modelos/curriculo/linkedin-exemplo.md`. Para usar o
 ## Projeto feito em equipe
 
 Diga o que a pessoa fez, sem tomar o projeto inteiro para ela: "Desenvolvi em equipe o módulo de pagamentos do app" em vez de "Participei do app" (vago demais) ou "Desenvolvi o app" (exagero). Use o mesmo texto no currículo, no LinkedIn e no portfólio, inclusive na versão em inglês do portfólio (`src/data/en.ts`).
+
+## Procurando emprego estando empregado
+
+Caso comum: a pessoa quer outra vaga e o chefe não pode perceber. Entregue estes passos antes de qualquer edição:
+
+- **Aviso geral à rede:** em *Configurações e privacidade > Visibilidade*, desligar "Compartilhar atualizações do perfil" antes de mexer em qualquer coisa. Além disso, a chave "Compartilhar com a rede" de cada experiência.
+- **Título e Sobre sem sinal de procura:** nada de "em busca de oportunidades" ou "aberto a propostas". O perfil mostra o que a pessoa já faz, com as palavras das vagas, e isso basta para aparecer nas buscas.
+- **Open to Work:** só "Somente recrutadores". O LinkedIn tenta esconder o aviso dos recrutadores da empresa atual, mas não garante. Confira a página de ajuda do LinkedIn na hora e diga isso ao usuário. Se o risco não valer a pena, deixe desligado.
+- **Tudo de uma vez:** fazer as mudanças num dia só deixa menos movimento visível.
+- **Recomendações:** pedir a ex-colegas e ex-gestores, não a quem está na empresa atual.
+- **Portfólio e GitHub:** o mesmo cuidado. Nada de "procurando vaga" no README de perfil nem no portfólio.
 
 ## O que fica com o usuário
 

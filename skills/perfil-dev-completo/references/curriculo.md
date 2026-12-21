@@ -14,7 +14,7 @@ O modelo está em `modelos/curriculo/cv.html` e o print em `exemplos/curriculo.p
   6. Habilidades, com idiomas na última linha.
 
   Para quem nunca trabalhou, Projetos vem antes de Experiência.
-- **Datas** no formato `mm/aaaa – mm/aaaa` ou `– atual`. Use o mesmo traço e os mesmos espaços em todas.
+- **Datas** no formato `mm/aaaa – mm/aaaa` ou `– atual`. Use o mesmo traço e os mesmos espaços em todas. Se a pessoa só deu o ano, use só o ano e pergunte os meses. Nunca invente o mês.
 - **Sem dados sensíveis:** CPF, RG, estado civil, endereço completo, foto.
 - **Ensino Médio sai** quando a pessoa já está numa graduação.
 - **Certificações:** uma linha em Habilidades (`Certificações: CCNA: Introdução às Redes — Cisco Networking Academy (12/2026)`), com o mesmo nome e data do LinkedIn. Procure nas publicações do LinkedIn certificados que a pessoa esqueceu de pôr no currículo.
@@ -26,6 +26,8 @@ O modelo está em `modelos/curriculo/cv.html` e o print em `exemplos/curriculo.p
   - Conte as páginas: `([regex]::Matches([IO.File]::ReadAllText($pdf),'/Type\s*/Page[^s]')).Count` tem que ser 1.
   - Se passar de 1 página, diminua as margens de `@page`, o `line-height` e o espaço dos `h2`. Não diminua o tamanho da fonte abaixo de 9,5pt.
   - Confira por imagem: `--screenshot` com `--window-size=820,1160`.
+  - Se o Edge falhar sem mensagem (por exemplo, porque já está aberto), acrescente `--user-data-dir="<pasta temporária vazia>"`.
+  - No Windows, pastas com caminho muito longo quebram o PowerShell, o Node e o Git. Gere o PDF numa pasta temporária de caminho curto e copie o resultado de volta.
 - **Publicar:** copie o PDF para `public/<nome>-cv.pdf` no portfólio e para `assets/curriculo.pdf` no repositório de perfil. Os botões "Currículo" apontam para eles.
 
 ## Texto

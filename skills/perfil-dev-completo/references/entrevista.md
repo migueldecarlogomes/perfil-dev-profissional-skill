@@ -18,9 +18,10 @@ Use na Fase 2, **sempre**, tenha a pessoa material pronto ou não. Cada escolha 
 ## 1. Como conduzir
 
 - **Um bloco por vez**, no máximo 6 perguntas por mensagem, numeradas. Espere a resposta antes do próximo bloco.
-- **Comece pelo objetivo.** Ele decide quais perguntas dos outros blocos valem a pena.
-- **Pule o que já foi dito** no pedido ou está no material.
-- **Ofereça opções** quando houver respostas típicas (use `AskUserQuestion`), e deixe sempre a saída "outro".
+- **Comece pelo objetivo.** Ele decide quais perguntas dos outros blocos valem a pena. Se o objetivo já veio no pedido, não pergunte de novo: confirme em meia linha e siga para as perguntas que ele abre.
+- **Pule o que já foi dito** no pedido ou está no material. Pode juntar perguntas de blocos diferentes numa mensagem quando elas dependem da mesma resposta.
+- **Pessoa perdida ("não sei por onde começar"):** antes das perguntas, 2 ou 3 linhas dizendo por que as respostas mudam o que vale a pena fazer. Não entregue orientação longa antes de saber o objetivo.
+- **Ofereça opções** quando houver respostas típicas (use `AskUserQuestion` se existir na sessão; senão, escreva as opções dentro da pergunta), e deixe sempre a saída "outro".
 - **Explique por que pergunta** quando não for óbvio ("pergunto porque, se a vaga é fora do Brasil, vale ter o currículo em inglês").
 - **Não decida sozinho** algo que tem resposta pessoal (mostrar o empregador atual, foto, tornar um repositório público, publicar no LinkedIn). Pergunte.
 
@@ -65,7 +66,7 @@ Use na Fase 2, **sempre**, tenha a pessoa material pronto ou não. Cada escolha 
 | Se a resposta for... | Então |
 |---|---|
 | Primeiro estágio, sem experiência | Projetos antes de Experiência no currículo; portfólio enxuto com 2 ou 3 projetos bem feitos |
-| Já empregado e procurando outro | Open to Work só para recrutadores; "Compartilhar com a rede" desligado nas edições |
+| Já empregado e procurando outro | Passos de discrição de `linkedin.md`, seção "Procurando emprego estando empregado" |
 | Trabalho principal é privado (empresa) | Projeto público na stack da vaga entra no plano de evolução; repositório demonstrativo se fizer sentido (`extras.md`) |
 | Vagas fora do Brasil ou empresas que pedem inglês | Currículo em inglês e portfólio com seletor PT / EN |
 | Mudança de stack ou de área | Matriz de vagas da área nova; projeto na stack nova antes de mudar o título |

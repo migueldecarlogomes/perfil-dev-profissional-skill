@@ -18,7 +18,9 @@ Vale para **qualquer cargo e nível**: back-end, front-end, mobile, dados, DevOp
 - **Quantas:** de 5 a 10 vagas reais do cargo, do nível e da região do usuário (ou remotas, se ele aceitar).
 - **Onde:** LinkedIn Vagas, Gupy, Programathor, Indeed e a página de carreiras de empresas da cidade. Use `WebSearch` (modo `extended` para vagas recentes) ou o navegador.
 - **O que anotar por vaga:** cargo, nível, obrigatórios e desejáveis, separados. Guarde o link para citar na resposta.
-- **Cuidado:** agregadores mostram vagas encerradas e sem data. Diga isso ao usuário e não trate uma vaga isolada como regra.
+- **Sites que bloqueiam:** muitos sites de vagas recusam leitura automática (erro 403 ou 410). Não insista no mesmo site: tente a página de carreiras da própria empresa, a página individual da vaga (em vez da lista), a Gupy da empresa ou o navegador do usuário. Se só conseguiu o resumo da busca, diga isso na tabela.
+- **Vagas sem data:** agregadores mostram vagas encerradas e sem data. Anote "sem data" na tabela, diga ao usuário e não trate uma vaga isolada como regra.
+- **Vagas repetidas:** a mesma vaga aparece em vários sites. Conte uma vez só.
 
 ## 2. Montar a matriz de palavras-chave
 

@@ -3,7 +3,7 @@ name: perfil-dev-completo
 description: Cria ou atualiza a presença profissional de quem trabalha com tecnologia (currículo, LinkedIn, portfólio e GitHub), tudo coerente e ligado entre si, para qualquer cargo e nível. Pesquisa vagas reais do cargo-alvo para conferir se o perfil atende ao que os recrutadores pedem e monta um plano do que estudar ou construir. Entrega portfólio Next.js publicado, README de perfil, calendário de contribuições automático, currículo ATS em PT e EN e LinkedIn revisado. Use quando o usuário pedir para criar, revisar ou atualizar currículo, LinkedIn, portfólio ou GitHub, perguntar se o perfil está bom para uma vaga, ou falar em se preparar para vagas.
 license: MIT
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
   language: pt-BR
 ---
 
@@ -71,9 +71,11 @@ Se a pessoa não tem nada, diga isso em uma linha e vá para a Fase 2.
 
 - um bloco por vez, no máximo 6 perguntas numeradas, começando pelo objetivo;
 - sem material: todos os blocos; com material: só o que ele não responde, mais o objetivo, os limites e a confirmação do que parece desatualizado;
-- `AskUserQuestion` quando houver opções claras.
+- `AskUserQuestion` quando houver opções claras e a ferramenta existir; senão, opções dentro da pergunta.
 
 Antes de construir, diga em uma ou duas linhas o que decidiu com as respostas e por quê.
+
+Se não der para perguntar (a pessoa pediu "só faz", ou não há ninguém para responder), siga com o que o pedido e o material dizem, decida do jeito mais conservador e liste no fim as perguntas que faria e as decisões que tomou sem resposta.
 
 ### Fase 3: Diagnóstico e alinhamento com as vagas
 1. Pesquise de 5 a 10 vagas reais do cargo, do nível e da região e monte a matriz de `references/vagas-alvo.md`.
