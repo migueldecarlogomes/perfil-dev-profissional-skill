@@ -13,6 +13,8 @@ Skill para agentes de IA (Claude Code, GitHub Copilot, Cursor, Codex e outros) q
 
 > **English:** an [Agent Skill](https://agentskills.io) that builds a developer's whole professional presence (portfolio site, GitHub profile README, auto-updating contribution graph, ATS-friendly resume and LinkedIn), all linked together. Instructions are in Portuguese.
 
+Não é da tecnologia (fisioterapia, direito, administração, educação...)? Use a skill irmã [perfil-profissional](https://github.com/migueldecarlogomes/perfil-profissional-skill), que monta currículo e LinkedIn para qualquer profissão, com as regras do conselho e sem expor pacientes ou clientes.
+
 ## Resultado
 
 O exemplo real, feito com esta skill para uma vaga de back-end .NET: [portfólio](https://migueldecarlogomes.github.io) e [perfil do GitHub](https://github.com/migueldecarlogomes).
