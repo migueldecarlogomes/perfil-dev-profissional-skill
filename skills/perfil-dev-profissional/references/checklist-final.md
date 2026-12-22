@@ -3,6 +3,7 @@
 Rode tudo antes de entregar. Marque o que passou e diga ao usuário o que não deu para conferir.
 
 ## Portfólio
+- [ ] O estilo foi escolhido pela pessoa (bloco 6 da entrevista) e os tokens do `globals.css` são os dessa direção, sem nenhum valor dos modelos. Se ela pediu um portfólio existente como base, a cor de destaque e as fontes foram trocadas, salvo pedido dela.
 - [ ] `npm run lint` sem erro e `npm run build` gerando todas as páginas.
 - [ ] Deploy com `success` (`gh run list -L 1`) e a URL publicada abrindo.
 - [ ] Em 1366px e em 375px: sem rolagem horizontal, sem erro no console e foco do teclado visível.

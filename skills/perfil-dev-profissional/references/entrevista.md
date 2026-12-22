@@ -2,8 +2,8 @@
 
 Use na Fase 2, **sempre**, tenha a pessoa material pronto ou não. Cada escolha (que cargo mirar, que projetos destacar, se precisa de portfólio completo, de currículo em inglês, de um projeto público novo) depende de uma resposta dela. Supor errado gera um perfil bonito para o objetivo errado.
 
-- **Sem base nenhuma** (nunca fez currículo, LinkedIn vazio, GitHub sem nada): não há o que auditar. Faça os blocos na ordem, do 1 ao 5.
-- **Com material** (currículo, LinkedIn, GitHub, portfólio): leia tudo antes e pergunte só o que o material não responde ou o que pode ter mudado. O objetivo (bloco 1) e os limites (bloco 5) se perguntam sempre, porque um perfil antigo não diz o que a pessoa quer hoje. Confirme também o que parece desatualizado em vez de corrigir por conta própria ("o LinkedIn diz que você ainda é estagiário na empresa X; ainda é?").
+- **Sem base nenhuma** (nunca fez currículo, LinkedIn vazio, GitHub sem nada): não há o que auditar. Faça os blocos na ordem, do 1 ao 6.
+- **Com material** (currículo, LinkedIn, GitHub, portfólio): leia tudo antes e pergunte só o que o material não responde ou o que pode ter mudado. O objetivo (bloco 1), os limites (bloco 5) e, se houver portfólio, o estilo (bloco 6) se perguntam sempre, porque um perfil antigo não diz o que a pessoa quer hoje. Confirme também o que parece desatualizado em vez de corrigir por conta própria ("o LinkedIn diz que você ainda é estagiário na empresa X; ainda é?").
 
 ## Sumário
 1. Como conduzir
@@ -12,8 +12,9 @@ Use na Fase 2, **sempre**, tenha a pessoa material pronto ou não. Cada escolha 
 4. Bloco 3: projetos e provas
 5. Bloco 4: stack e extras
 6. Bloco 5: limites e preferências
-7. Decisões que saem das respostas
-8. Quando a pessoa não sabe responder
+7. Bloco 6: estilo do portfólio (sempre que houver portfólio)
+8. Decisões que saem das respostas
+9. Quando a pessoa não sabe responder
 
 ## 1. Como conduzir
 
@@ -59,9 +60,24 @@ Use na Fase 2, **sempre**, tenha a pessoa material pronto ou não. Cada escolha 
 1. Algo que não pode aparecer? (nome da empresa, sistema interno, prints, um período)
 2. Quer que eu edite o LinkedIn no seu navegador ou prefere receber os textos para colar?
 3. Posso fazer push e publicar no seu GitHub, ou você prefere revisar antes?
-4. Prefere algum estilo visual para o portfólio, ou deixo a identidade com a skill de design?
 
-## 7. Decisões que saem das respostas
+## 7. Bloco 6: estilo do portfólio (sempre que houver portfólio)
+
+Cada pessoa quer um portfólio do seu jeito. **Pergunte sempre**, mesmo quando todo o resto já está respondido, e nunca copie o visual dos modelos ou dos prints da skill por conta própria. Eles mostram o nível de acabamento esperado, não a cara que o site deve ter.
+
+1. Que sensação o site deve passar? (sóbrio e profissional, minimalista e limpo, ousado e criativo, leve e divertido, técnico, ou outro)
+2. Claro, escuro ou os dois, com botão para trocar?
+3. Alguma cor que você gosta, ou uma que quer evitar?
+4. Tem algum site, portfólio ou app cujo visual você admira? Mande o link ou um print.
+5. O que deve chamar atenção primeiro: os projetos, você (foto e apresentação), o código, ou os números?
+6. Prefere tudo numa página longa ou páginas separadas para cada projeto?
+
+**Se a pessoa não souber:** monte 2 ou 3 direções bem diferentes entre si (um print só do topo de cada, com cor, fontes e o primeiro bloco) e deixe escolher. Use a skill `frontend-design` para criar as direções.
+
+**Se a pessoa pedir para usar como base um portfólio que ela já viu** (inclusive o que serviu de referência para esta skill): peça o link ou o print. Use como base de estrutura e acabamento, e pergunte o que mudar. Por padrão, troque ao menos a cor de destaque e as fontes, para o site ser dela.
+
+**Se não der para perguntar:** escolha uma direção sóbria, que combine com a área da pessoa e seja diferente dos modelos, e liste no fim as perguntas de estilo que faria.
+## 8. Decisões que saem das respostas
 
 | Se a resposta for... | Então |
 |---|---|
@@ -73,12 +89,15 @@ Use na Fase 2, **sempre**, tenha a pessoa material pronto ou não. Cada escolha 
 | Cargo que não é de programação (UX, dados, QA) | Portfólio e GitHub no formato de `vagas-alvo.md`, seção 4b |
 | Pouco tempo ou pressa | Currículo e LinkedIn primeiro; portfólio e README depois |
 | Não quer edição pelo navegador | Textos prontos para colar, com o limite de caracteres de cada campo |
+| Mandou link ou print de um site que admira | Use como inspiração de clima, cor e organização, sem copiar o site; diga o que aproveitou |
+| Quer como base um portfólio que já viu | Estrutura e acabamento dele, com a cor de destaque e as fontes trocadas, salvo se a pessoa pedir igual |
 
 Diga ao usuário, em uma ou duas linhas, o que você decidiu e por quê, antes de construir.
 
-## 8. Quando a pessoa não sabe responder
+## 9. Quando a pessoa não sabe responder
 
 - **Objetivo indefinido:** mostre 2 ou 3 caminhos possíveis com o que cada um exige (a pesquisa de vagas serve para isso) e peça que escolha um para começar. O perfil pode mudar depois.
 - **Não lembra datas:** sugira onde achar (contrato, histórico, data do primeiro commit). Enquanto isso, deixe de fora em vez de chutar.
 - **Acha que não tem projeto bom:** pergunte de novo com exemplos (trabalho da faculdade, script que resolve algo do dia a dia, contribuição em equipe). Quase sempre aparece algo real.
+- **Não sabe que estilo quer:** mostre 2 ou 3 direções em print, como diz o bloco 6, em vez de descrever em texto.
 - **Não quer responder algo:** tudo bem. Siga sem aquilo e liste em "Não incluído".

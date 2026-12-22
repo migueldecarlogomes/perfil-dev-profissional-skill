@@ -4,7 +4,7 @@ description: Cria ou atualiza a presença profissional de quem trabalha com tecn
 license: MIT
 compatibility: Portfólio e GitHub exigem git, Node.js 20+ e GitHub CLI com login. Currículo, LinkedIn e pesquisa de vagas precisam só de busca na web. Azure CLI opcional, só leitura.
 metadata:
-  version: "2.4.0"
+  version: "2.5.0"
   language: pt-BR
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 Monta e mantém os 4 pilares profissionais (**currículo, LinkedIn, portfólio e GitHub**) e confere se eles respondem ao que as vagas do cargo-alvo pedem. Os pilares contam a mesma história e apontam um para o outro.
 
-A régua de qualidade visual e de código está nos prints de `exemplos/` e no código de `modelos/`. Os modelos vieram de um perfil real, com os dados trocados por uma pessoa fictícia (Alex Exemplo); os prints mostram o perfil real que serviu de referência visual. Os dois servem de padrão de acabamento: troque todos os dados pelos da pessoa atendida. A skill vale para qualquer cargo e nível. O que muda de um caso para outro sai da pesquisa de vagas, nunca de uma lista fixa nem dos modelos.
+A régua de qualidade visual e de código está nos prints de `exemplos/` e no código de `modelos/`. Os modelos vieram de um perfil real, com os dados trocados por uma pessoa fictícia (Alex Exemplo); os prints mostram o perfil real que serviu de referência visual. Os dois servem de padrão de **acabamento**, não de visual: troque todos os dados pelos da pessoa atendida, e o estilo do portfólio (cores, fontes, layout) sai sempre de uma pergunta a ela, para que cada perfil fique diferente. A skill vale para qualquer cargo e nível. O que muda de um caso para outro sai da pesquisa de vagas, nunca de uma lista fixa nem dos modelos.
 
 ## Quando usar
 
@@ -72,7 +72,8 @@ Se a pessoa não tem nada, diga isso em uma linha e vá para a Fase 2.
 
 - um bloco por vez, no máximo 6 perguntas numeradas, começando pelo objetivo;
 - sem material: todos os blocos; com material: só o que ele não responde, mais o objetivo, os limites e a confirmação do que parece desatualizado;
-- `AskUserQuestion` quando houver opções claras e a ferramenta existir; senão, opções dentro da pergunta.
+- `AskUserQuestion` quando houver opções claras e a ferramenta existir; senão, opções dentro da pergunta;
+- se houver portfólio, **pergunte sempre o estilo** (bloco 6): sensação, claro ou escuro, cores, sites de referência por link ou print. O visual dos modelos só serve de base se a pessoa pedir e mandar o link ou o print.
 
 Antes de construir, diga em uma ou duas linhas o que decidiu com as respostas e por quê.
 
@@ -114,7 +115,7 @@ Chame pela ferramenta `Skill` quando estiverem disponíveis. Se não existir na 
 
 | Momento | Skill | Para quê |
 |---|---|---|
-| Antes de desenhar o portfólio | `frontend-design:frontend-design` | Identidade visual própria |
+| Antes de desenhar o portfólio | `frontend-design:frontend-design` | Transformar as respostas de estilo numa identidade visual, ou montar 2 ou 3 direções para a pessoa escolher |
 | Portfólio no ar | `design:design-critique`, `design:accessibility-review` | Hierarquia, contraste, teclado, celular |
 | Gráficos | `dataviz` | Cores e escalas legíveis |
 | Antes de publicar código | `code-review`, `simplify` | Bugs e repetição |

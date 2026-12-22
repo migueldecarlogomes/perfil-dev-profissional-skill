@@ -32,26 +32,31 @@ O modelo completo, em produção, está em `modelos/portfolio/`; os prints estã
   - Português é o padrão no HTML estático; páginas que exportam `metadata` ou `generateStaticParams` ficam como Server Components e delegam a renderização traduzida para um `Conteudo.tsx` cliente na mesma pasta.
   - Mantenha os `id` das seções de `/stack/` (`#back-end`, `#banco-de-dados`, `#front-end`, `#ferramentas`) sempre nos slugs originais, para não quebrar os links do README do GitHub quando o site estiver em inglês.
 
-## Design (o que o usuário aprovou e o que rejeitou)
+## Design: o estilo é da pessoa
 
-- **Rejeitado: imitar o GitHub.** O usuário achou estranho ("parece que eu tô e não tô"). O site tem que ter identidade própria.
-- **Aprovado: tema escuro com uma cor forte.** Os tokens de `globals.css` do modelo são:
-  - fundos: papel `#100c0d`, cartão `#181213`, papel-2 `#221617`;
-  - textos: tinta `#f6eeee`, suave `#bba7a8`;
-  - linhas: `#302223`;
-  - destaque: vermelho `#ff6b70`, botão `#d7263d`.
+**O visual sai do bloco 6 de `entrevista.md`, nunca dos modelos.** Os modelos e os prints da skill entregam a arquitetura (páginas, dados, componentes, seletor de idioma, calendário) e o nível de acabamento. A cara do site (cores, fontes, layout do topo, elemento de assinatura) é escolhida com a pessoa, para que cada portfólio fique diferente.
 
-  Para outro usuário, escolha outra cor de destaque, pensando no mundo dele, com a skill `frontend-design`. Não copie o vermelho.
-- **Fontes:** Bricolage Grotesque (títulos, bold, `letter-spacing -0.035em`, `line-height .95`), Instrument Sans (texto) e JetBrains Mono (código). Carregue com `next/font/google`.
+- **Sem resposta de estilo, não desenhe.** Pergunte primeiro. Se a pessoa não souber, mostre 2 ou 3 direções em print, com a skill `frontend-design`.
+- **Link ou print de referência:** use como inspiração de clima, cor e organização. Não copie o site, e diga o que aproveitou de cada referência.
+- **"Quero igual ao portfólio X":** só quando a pessoa pedir e mandar o link ou o print. Use a estrutura e o acabamento e troque, por padrão, a cor de destaque e as fontes. Faça idêntico só se ela pedir de novo, deixando claro que vai ficar igual.
+- **Tokens no `globals.css`:** troque todos (fundos, textos, linhas, destaque) pelos da direção escolhida. Os valores que vêm nos modelos são os do perfil de referência e não devem ficar no resultado.
+- **Fontes:** escolha com a direção, carregadas com `next/font/google`. Uma para títulos e outra para texto bastam; uma monoespaçada só se houver código na tela.
+- **Elemento de assinatura:** o bloco `Resposta` (JSON de API) dos modelos combina com back-end. Para outro cargo ou outro estilo, crie o elemento que faz sentido para a pessoa (um gráfico para dados, um protótipo para UX, um terminal para DevOps) ou nenhum.
+- **Claro e escuro:** siga a resposta. Se for "os dois", respeite `prefers-color-scheme` e ofereça o botão.
+- **O que costuma dar errado, em qualquer estilo:**
+  - imitar a interface de outro produto (por exemplo, fazer o site parecer o GitHub) deixa o site sem identidade;
+  - uma cor de destaque forte e pouca coisa competindo com ela funciona melhor que muitas cores;
+  - contraste de texto abaixo do recomendado (confira com `design:accessibility-review`).
+
 - **Ícones de stack: logo real, nunca monograma inventado.**
   - Use skillicons.dev (tema escuro), baixados para `public/icones/`.
-  - Se o skillicons não tiver o ícone, use o Devicon (MIT) dentro de um quadrado no mesmo estilo: `svg 256x256`, `rect rx=60 fill=#242938`, logo em `x=26 y=26 width=204`.
+  - Se o skillicons não tiver o ícone, use o Devicon (MIT). Ícones sem cor própria ficam todos do mesmo jeito: sem fundo, ou com um quadrado na cor do tema escolhido.
   - Quando duas tecnologias têm o mesmo logo oficial (React e React Native usam o mesmo átomo), mantenha o logo e mude a moldura: o React Native fica com o átomo dentro de um celular.
   - Confira cada logo olhando a imagem: "ASP.NET Core", "EF Core", "SQL Server", "React Native", "Azure DevOps" e "Claude Code" já vieram errados.
 - **Logos dos projetos:** tire do repositório (`public/icone-512.png`, `assets/logo*.png`, `*.svg`). Escolha a versão que funciona em fundo escuro.
   - Aparece em todo lugar onde o nome do projeto é título: lista, página do projeto, "Onde eu usei" e cartões do README.
   - Projeto sem logo ganha um monograma no estilo do site, que também vira o `icon.svg` da aba.
-- **Foto:** fica só no hero do site e no avatar do GitHub e do LinkedIn. Nunca repita a mesma foto no banner do README.
+- **Foto:** se a pessoa quiser foto, ela fica só no hero do site e no avatar do GitHub e do LinkedIn. Nunca repita a mesma foto no banner do README.
 - **Movimento:** pouco. Respeite `prefers-reduced-motion`.
 
 ## Textos
